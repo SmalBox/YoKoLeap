@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "site": "lingoleap-official",
+  "origin": "https://smalbox.github.io",
+  "path": "/YoKoLeap/",
+  "endpoint": "https://yokoleap.aibox.nl/api/v1/web-analytics/events"
+}

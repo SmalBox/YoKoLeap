@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffdf8">
+  <meta name="description" content="语可跃 YoKoLeap，桌面中英韩语言助手。窗口与区块吸附、吸管取色、涂抹马赛克和八方向标注，接上桌面贴图、离线识别翻译与学习积累。模型一键安装，自选 AI，资料留在本机。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://yokoleap.aibox.nl; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="语可跃 YoKoLeap · 让每一次查词，都有下文">
+  <meta property="og:description" content="从截图取词、桌面贴图到离线整句翻译与学习积累。中文母语者的桌面韩语助手。">
+  <meta property="og:url" content="https://smalbox.github.io/YoKoLeap/">
+  <meta property="og:image" content="https://smalbox.github.io/YoKoLeap/assets/app-icon.png">
+  <title>语可跃 YoKoLeap · 让每一次查词，都有下文</title>
+  <link rel="icon" href="assets/logo.svg?v=20261106-motion-1" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="assets/site.css?v=20261129-v0460">
+  <link rel="stylesheet" href="assets/motion.css?v=20261128-v0452">
+  <script src="assets/site.js?v=20261128-v0452" defer></script>
+  <script src="assets/motion.js?v=20261128-v0452" defer></script>
+  <script src="assets/analytics.js?v=20261128-analytics-1" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要内容</a>
+  <div class="page-atmosphere motion-layer" aria-hidden="true" inert><span class="ambient-wash wash-pink"></span><span class="ambient-wash wash-garden"></span><i class="ambient-mote"></i><i class="ambient-mote"></i><i class="ambient-mote"></i><i class="ambient-mote"></i><i class="ambient-mote"></i><i class="ambient-mote"></i><i class="ambient-mote"></i><i class="ambient-mote"></i></div>
+  <svg class="icon-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5v15M3 4c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5ZM20 2v4m-2-2h4"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11a9 9 0 0 1-9 9 9 9 0 0 1-4-.9L3 21l1.9-5A9 9 0 1 1 21 11Z"/><path d="M8 10h8m-8 4h5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="m11 4-6 5H2v6h3l6 5Zm4 4a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 10 7-10 7Z"/></symbol>
+    <symbol id="i-mac" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol>
+  </defs></svg>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="语可跃 YoKoLeap 首页"><span class="brand-mascot motion-layer" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="157.144888485 186.482321347 547.613970588 547.613970588" class="motion-pig" aria-hidden="true" focusable="false"><g class="pig-body"><path fill="#ff299b" d="M295 388C275 363 274 324 293 301C318 273 346 273 367 280C380 283 394 289 405 294Q410 297 404 300C377 314 353 333 332 354C389 316 450 289 513 282C535 279 559 278 579 287C554 275 529 270 506 269Q500 269 503 263C518 238 541 223 558 223C598 222 629 259 639 291Q642 299 642 306C679 329 700 365 703 401C710 468 663 520 593 562C567 539 531 540 505 552C482 562 468 582 466 598L451 600C426 568 374 559 334 594L320 588C302 601 268 613 245 609C234 608 232 601 240 596C262 579 270 554 260 519C226 524 191 513 174 493C151 470 155 441 174 424C190 410 218 408 235 425C246 436 250 451 242 461C236 471 219 470 219 460C223 450 216 441 210 440C198 437 188 448 194 461C201 478 222 486 239 483L260 471C266 440 278 411 295 388Z" />
+  </g><g class="pig-snout-motion"><g transform="rotate(-18 523 418)">
+    <ellipse cx="523" cy="418" rx="88" ry="60" fill="#ffffff" />
+    <rect x="477" y="392" width="32" height="54" rx="16" fill="#ff299b" />
+    <rect x="541" y="392" width="32" height="54" rx="16" fill="#ff299b" />
+  </g>
+  </g><g class="pig-quote-left" fill="#ffcc00"><path d="M365 660C346 656 334 643 335 626C337 604 364 588 391 588C419 588 442 603 440 623C438 654 399 687 351 697C343 700 339 691 346 686C357 679 365 670 365 660Z" />
+    </g><g class="pig-quote-right" fill="#ffcc00"><path d="M513 640C494 636 481 624 482 604C482 581 507 562 533 561C558 557 582 565 588 581C602 616 564 654 508 674C490 682 484 673 496 666C506 659 512 649 513 640Z" />
+  </g></svg>
+<span class="logo-trail"><i>✦</i><i>✧</i><i>✦</i></span></span><span>YoKoLeap<small>语可跃</small></span></a>
+      <button class="motion-toggle" type="button" hidden aria-pressed="false" aria-label="暂停页面动效" title="暂停页面动效"><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg><span data-motion-label>暂停动效</span></button>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="打开导航"><svg class="icon"><use href="#i-menu"/></svg></button>
+      <nav id="navigation" class="navigation" aria-label="主导航"><a href="#experience">体验语可跃</a><a href="#offline">安装与离线</a><a href="#questions">常见问题</a><a class="nav-download" href="#download" data-analytics-event="download_section_click" data-analytics-position="hero">下载语可跃 <svg class="icon"><use href="#i-arrow"/></svg></a></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="experience" aria-labelledby="hero-title">
+      <div class="hero-garden motion-scene" data-motion-view="off" aria-hidden="true" inert><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" class="garden-scene" aria-hidden="true">
+  <g class="garden-sprout garden-sprout-one">
+    <path d="M259 159Q251 112 274 61" fill="none" stroke="#9aaf8b" stroke-width="2" stroke-linecap="round"/>
+    <path d="M263 129Q228 128 226 99Q255 99 263 129Z" fill="#c7d6ba"/>
+    <path d="M265 109Q300 106 303 78Q273 80 265 109Z" fill="#b0c7a7"/>
+    <path d="M271 82Q250 65 261 40Q283 55 271 82Z" fill="#d2dfbf"/>
+    <path d="M274 64Q296 59 296 39Q276 43 274 64Z" fill="#e8c3cf"/>
+  </g>
+  <g class="garden-sprout garden-sprout-two">
+    <path d="M307 160Q298 124 323 97" fill="none" stroke="#b2c2a0" stroke-width="2" stroke-linecap="round"/>
+    <path d="M308 140Q282 143 280 120Q303 116 308 140Z" fill="#d9dcb2"/>
+    <path d="M315 122Q339 125 345 104Q324 99 315 122Z" fill="#bdcdb1"/>
+    <path d="M323 101Q312 83 325 69Q342 86 323 101Z" fill="#f0d28b"/>
+  </g>
+  <g transform="translate(147 40) scale(.29)">
+    <g class="garden-butterfly">
+      <path d="M61 96C42 108 22 103 24 87C8 89 6 74 17 67C-1 51 7 21 26 24C48 27 63 55 61 96Z" fill="#efa8c5"/>
+      <path d="M70 96C88 104 103 94 98 81C117 78 120 61 109 53C128 32 116 9 98 18C76 29 64 58 70 96Z" fill="#ecd183"/>
+    </g>
+  </g>
+  <g transform="translate(218 9) scale(.17)">
+    <g class="garden-butterfly garden-butterfly-second">
+      <path d="M61 96C42 108 22 103 24 87C8 89 6 74 17 67C-1 51 7 21 26 24C48 27 63 55 61 96Z" fill="#d5c5e2"/>
+      <path d="M70 96C88 104 103 94 98 81C117 78 120 61 109 53C128 32 116 9 98 18C76 29 64 58 70 96Z" fill="#d5dfb8"/>
+    </g>
+  </g>
+  <g class="garden-seeds" fill="#dbc47e">
+    <circle cx="202" cy="111" r="2"/><circle cx="166" cy="91" r="1.5"/>
+    <path d="M232 78Q221 77 223 69Q225 63 231 65Q236 70 232 78Z" fill="#e9c3d0"/>
+  </g>
+</svg>
+</div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> 给中文母语者的韩语桌面助手</p>
+        <h1 id="hero-title">让每一次查词，<br>都<span class="pink-word">有下文<svg viewBox="0 0 300 20" aria-hidden="true"><path d="M4 14Q130-3 294 9"/></svg></span>。</h1>
+        <p class="hero-description">喜欢的句子、短片段，截下来，也留下来。<br>截图取词、短录屏与离线翻译，接上理解和练习，<br class="desktop-break">把零散的好奇，变成慢慢积累的能力。</p>
+        <div class="hero-actions"><a class="button button-dark" href="#download" data-analytics-event="download_section_click" data-analytics-position="hero"><svg class="icon"><use href="#i-download"/></svg> 下载桌面版</a><a class="text-link" href="#scenes">看看能做什么 <svg class="icon"><use href="#i-arrow"/></svg></a></div>
+        <p class="hero-meta">截图贴图 · 离线识别 · 中英韩离线翻译 · 自选 AI</p>
+        <div class="shortcut"><span>下一句韩语，随时查。</span><kbd>⌘</kbd><kbd>⇧</kbd><kbd>Space</kbd></div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-note"><svg class="icon"><use href="#i-spark"/></svg> 试着切换，看看语可跃怎么帮你</div>
+        <div class="demo-switch" role="group" aria-label="切换功能演示"><button type="button" data-demo-mode="read" aria-pressed="true">读懂一句</button><button type="button" data-demo-mode="express" aria-pressed="false">自然表达</button><button type="button" data-demo-mode="collect" aria-pressed="false">留下来学</button></div>
+        <div class="app-demo" aria-label="语可跃功能交互示意">
+          <div class="app-titlebar"><div class="traffic-lights" aria-hidden="true"><i></i><i></i><i></i></div><span>YoKoLeap 语可跃</span><svg class="icon"><use href="#i-search"/></svg></div>
+          <div class="app-body">
+            <aside class="app-sidebar" aria-hidden="true"><img src="assets/logo.svg?v=20261106-motion-1" width="45" height="45" alt=""><span class="demo-sidebar-item active"><svg class="icon"><use href="#i-search"/></svg> 即时查询</span><span class="demo-sidebar-item"><svg class="icon"><use href="#i-book"/></svg> 基础词典</span><span class="demo-sidebar-item"><svg class="icon"><use href="#i-star"/></svg> 个人资料</span><span class="demo-sidebar-item"><svg class="icon"><use href="#i-message"/></svg> 学习库</span><span class="sidebar-bottom"><i></i> 我的学习空间</span></aside>
+            <div class="demo-content" id="demo-content" aria-live="polite">
+              <div class="demo-read demo-panel" data-demo-panel="read">
+                <div class="demo-heading"><span>即时理解</span><span class="mini-label">韩语 → 中文</span></div>
+                <p class="korean-sentence" lang="ko">지금 이 순간을<br><mark>기억하고 싶어요.</mark></p>
+                <div class="demo-translation"><span>自然中文</span><h2>想记住此时此刻。</h2><p lang="en">I want to remember this moment.</p></div>
+                <div class="grammar-row"><span lang="ko">기억하다</span><span>记住</span><b>词汇</b></div><div class="grammar-row"><span lang="ko">-고 싶어요</span><span>想要做某事</span><b>语法</b></div>
+                <button class="demo-save" type="button" data-demo-save><svg class="icon"><use href="#i-star"/></svg><span>把这句放进示例学习库</span></button>
+              </div>
+              <div class="demo-express demo-panel" data-demo-panel="express" hidden>
+                <div class="demo-heading"><span>自然表达</span><span class="mini-label">中文 → 韩语</span></div><p class="source-sentence">麻烦确认一下这个文件。</p>
+                <div class="expression-choice"><span>日常礼貌</span><p lang="ko">이 파일을 확인해 주세요.</p><small>清楚、礼貌地提出请求。</small></div><div class="expression-choice formal"><span>工作沟通</span><p lang="ko">이 파일을 확인 부탁드립니다.</p><small>更郑重，适合工作消息或邮件。</small></div><p class="demo-tip"><svg class="icon"><use href="#i-message"/></svg> 不止看译文，也理解语气和用法。</p>
+              </div>
+              <div class="demo-collect demo-panel" data-demo-panel="collect" hidden>
+                <div class="demo-heading"><span>我的学习库</span><span class="mini-label">一点一点积累</span></div><p class="collection-intro">今天遇见的，留给明天的自己。</p>
+                <div class="collection-item"><span class="collection-icon pink"><svg class="icon"><use href="#i-book"/></svg></span><div><strong lang="ko">기억하다</strong><p>记住 · 从喜欢的句子里留下</p></div><span class="tiny-tag">词汇</span></div>
+                <div class="collection-item"><span class="collection-icon yellow"><svg class="icon"><use href="#i-message"/></svg></span><div><strong lang="ko">-고 싶어요</strong><p>想要做某事 · 试着写一句</p></div><span class="tiny-tag">语法</span></div>
+                <div class="learning-dimensions"><span>认识</span><span>听辨</span><span>写出</span><span>对话</span><span>造句</span></div><div class="collection-note"><svg class="icon"><use href="#i-check"/></svg><span>解释、原句、笔记，一起留下。</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="saved-bubble" aria-live="polite"><span class="bubble-check"><svg class="icon"><use href="#i-check"/></svg></span><div><strong id="bubble-title">查过，也记得。</strong><span id="bubble-description">让好内容成为你的资料。</span></div><img src="assets/logo.svg?v=20261106-motion-1" width="55" height="55" alt=""></div>
+        <p class="demo-disclaimer">功能交互示意 · 示例内容，不会发起 AI 请求</p>
+      </div>
+    </section>
+
+    <div class="facts-band"><div class="container facts"><p>从遇见韩语，<br><strong>到更懂韩语。</strong></p><div><strong>11,000<span>+</span></strong><span>独立词形，离线随手查</span></div><div><strong>韩 · 中 · 英</strong><span>三语对照，理解更完整</span></div><div><strong>你的本机</strong><span>个人资料，由自己积累</span></div></div></div>
+
+    <section class="section container scenes" id="scenes" aria-labelledby="scenes-title">
+      <div class="section-heading"><div><p class="eyebrow">不只在上课时，才学韩语</p><h2 id="scenes-title">喜欢的内容，<br>就是最好的开始。</h2></div><p>那些让你停下来的一句话，<br>都可以成为下一次进步的起点。</p></div>
+      <div class="scene-grid">
+        <article class="scene scene-culture"><div class="scene-art record-art" aria-hidden="true"><div class="record"><i></i><span>한 순간</span></div><div class="lyric-slip"><small>喜欢的那一句</small><span lang="ko">기억하고 싶어요.</span><b>想记住此时此刻。</b></div><span class="art-star">✦</span></div><p class="scene-index">01 / 歌词 · 影视 · 文化</p><h3>喜欢，所以想再懂一点。</h3><p>截取歌词或台词，离线识别后选词查询；需要时再用 AI 理解语气，让触动你的句子变得更清晰。</p></article>
+        <article class="scene scene-reading"><div class="scene-art paper-art" aria-hidden="true"><div class="paper"><span>오늘의 한국어</span><div class="paper-line"></div><p lang="ko">단어 하나에서<br><mark>넓어지는</mark> 세계.</p><div class="paper-line short"></div><div class="paper-line"></div></div><span class="paper-sticker"><img src="assets/reading.svg" width="50" height="50" alt=""></span></div><p class="scene-index">02 / 教材 · 阅读 · 日常</p><h3>卡住的地方，顺着读下去。</h3><p>把教材片段贴在桌面作参考，标注重点、提取文字，先查基础词典，再带着语境深入理解。</p></article>
+        <article class="scene scene-work"><div class="scene-art chat-art" aria-hidden="true"><div class="chat-bubble chinese">麻烦确认一下这个文件。</div><div class="chat-bubble korean" lang="ko">확인 부탁드립니다.<span>工作沟通 · 郑重礼貌</span></div><span class="chat-caption"><svg class="icon"><use href="#i-check"/></svg> 找到更合适的说法</span></div><p class="scene-index">03 / 消息 · 邮件 · 工作</p><h3>不只说对，也想说得合适。</h3><p>从中文或英文出发，比较韩语的不同说法，理解敬语和使用场景，慢慢找到表达的分寸。</p></article>
+      </div>
+    </section>
+
+    <section class="section container capture-section" id="capture" aria-labelledby="capture-title">
+      <div class="capture-grid">
+        <figure class="capture-figure">
+          <div class="capture-stage" aria-hidden="true">
+            <div class="capture-sheet"><span class="capture-document-label">喜欢的片段 · 읽고 싶은 순간</span><p lang="ko">오늘의 작은 발견이<br>내일의 배움이 됩니다.</p><div class="capture-crop"><span class="capture-size">480 × 180</span><p lang="ko">기억하고 싶은 순간</p><span class="capture-mark">想记住的那个瞬间</span></div><div class="capture-tool-strip"><span>画笔</span><span>文字</span><span>马赛克</span><span>贴图</span><span class="capture-tool-active">识别文字</span></div></div>
+            <div class="capture-pin"><span class="capture-pin-label">✦ 贴在桌面，慢慢读</span><p lang="ko">기억하고 싶은 순간</p><span class="capture-pin-note">识别内容可修正 · 选词继续查</span></div>
+            <span class="capture-local"><svg class="icon"><use href="#i-lock"/></svg> 中 · 英 · 韩，离线识别</span>
+          </div>
+          <figcaption>截图与桌面贴片功能示意 · 长截图、文字贴图与历史管理</figcaption>
+        </figure>
+        <div class="capture-copy">
+          <p class="eyebrow">v0.48.0 · 放在桌面，安心常用</p>
+          <h2 id="capture-title">看到的，截下来。<br>有用的，<span class="pink-text">留在手边。</span></h2>
+          <p class="capture-intro">框选、取色、涂抹，常用操作就在手边。<br>文字跟着拖动，贴图样式随主题变换。<br>再接上离线识别、翻译与学习，留下值得记住的内容。</p>
+          <div class="capture-benefits">
+            <article><span>01</span><div><h3>选得准，原图清楚。</h3><p>窗口与清晰区块自动吸附，原亮度预览和像素尺寸帮助确认范围。长截图支持手动与自动滚动，默认原图无损 PNG，导出可选高清或紧凑 JPEG。</p></div></article>
+            <article><span>02</span><div><h3>贴在手边，层次清楚。</h3><p>贴图样式在菜单旁展开，圆角、主题色轮廓与羽化光晕按需选择。截图原位变成贴图，流光确认位置；锁定、穿透、分组与 Mac 触控板捏合缩放、双指调透明度继续顺手可用。</p></div></article>
+            <article><span>03</span><div><h3>随手标注，接着积累。</h3><p>吸管取色、涂抹马赛克、水平／垂直镜像，按住 Shift 画八方向直线，文字原位编辑和拖动更顺畅。离线识别后修正、查词、翻译，缩略图与历史版本帮你找回有用内容。</p></div></article>
+          </div>
+          <a class="text-link" href="#download" data-analytics-event="download_section_click" data-analytics-position="hero">下载语可跃桌面版 <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container offline-section" id="offline" aria-labelledby="offline-title">
+      <div class="section-heading"><div><p class="eyebrow">v0.48.0 · 模型装一次，之后离线用</p><h2 id="offline-title">查词之外，<br>整句话也能<span class="pink-text">读懂。</span></h2></div><p>词典先给精确结果，模型接着翻译。<br>讲解与提问，需要时再选 AI。</p></div>
+      <div class="offline-grid">
+        <div class="offline-preview"><span class="offline-badge"><svg class="icon"><use href="#i-lock"/></svg> 离线翻译 · 本机运行</span><div class="offline-original"><small>输入 · 中文</small><p>我今天想吃米饭。</p></div><div class="offline-primary"><small>主译文 · 韩语</small><p lang="ko">오늘은 밥을 먹고 싶어요.</p></div><div class="offline-secondary"><small>对照 · 英语</small><p lang="en">I would like to eat rice today.</p></div><p class="offline-demo-note">功能示意 · 不会在网页中生成翻译</p></div>
+        <div class="offline-steps"><article><span>01</span><div><h3>下载程序，解压打开。</h3><p>选择 macOS Apple Silicon 或 Windows x64 完整 ZIP。词典、截图贴图、短录屏、OCR 和翻译引擎已经备好。</p></div></article><article><span>02</span><div><h3>点击“下载并启用”。</h3><p>设置 → 查询与翻译，选择 Q8 推荐模型（约 1.91 GB）或 Q6 较小模型（约 1.47 GB）。默认腾讯CNB源，可切换 GitHub源或原始源，自动校验、安装和配置，不用找路径。</p></div></article><article><span>03</span><div><h3>断网以后，接着读。</h3><p>下载可暂停、续传，切换页面也会继续。准备阶段有清楚提示，主译文先显示，再补上另一种语言对照；模型随程序更新继续复用。</p></div></article><a class="text-link" href="#download" data-analytics-event="download_section_click" data-analytics-position="hero">先下载语可跃 <svg class="icon"><use href="#i-arrow"/></svg></a></div>
+      </div>
+      <div class="offline-manual-download" aria-label="手动下载离线模型"><div><strong>下载慢或失败？也可手动下载。</strong><p>模型只需下载一次，Mac 和 Windows 共用。下载完成后，在软件设置中选择“安装已下载的模型文件”，自动校验并配置。</p></div><div class="offline-model-links"><a href="https://cnb.cool/DipSugar/YoKoLeap/-/releases/download/models-hy-mt2-1.8b-a0c709d9/Hy-MT2-1.8B-Q8_0.gguf" target="_blank" rel="noopener" data-analytics-event="model_download_click" data-analytics-position="offline">Q8 推荐 · 腾讯CNB源 · 1.91 GB ↗</a><a href="https://github.com/SmalBox/YoKoLeap/releases/download/models-hy-mt2-1.8b-a0c709d9/Hy-MT2-1.8B-Q8_0.gguf" target="_blank" rel="noopener" data-analytics-event="model_download_click" data-analytics-position="offline">Q8 推荐 · GitHub源 · 1.91 GB ↗</a><a href="https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF/resolve/a0c709d9fac510f2c807aa3af52872340dc37a4a/Hy-MT2-1.8B-Q6_K.gguf" target="_blank" rel="noopener" data-analytics-event="model_download_click" data-analytics-position="offline">下载 Q6 较小模型 · 1.47 GB ↗</a></div></div>
+      <details class="offline-deployment"><summary>电脑完全不能联网？查看 U 盘部署步骤 <span aria-hidden="true">＋</span></summary><div class="offline-deployment-body"><p>在可联网电脑下载完整程序与一个模型，复制到离线电脑；保留模型原文件名，按下图放置后启动即可。也可在软件设置中选择“安装已下载的模型文件”，完全在本机完成校验和配置，无需额外运行环境。</p><div class="offline-folders"><div><h3>Mac · 模型在 .app 外面</h3><pre>应用程序/
+  YoKoLeap.app
+  YoKoLeap-models/
+    Hy-MT2-1.8B-Q8_0.gguf</pre></div><div><h3>Windows · 模型目录与 EXE 同级</h3><pre>YoKoLeap/
+  YoKoLeap.exe
+  resources/
+  …其他随包文件…
+  YoKoLeap-models/
+    Hy-MT2-1.8B-Q8_0.gguf</pre></div></div><p>选择 Q6 时文件名换为 Hy-MT2-1.8B-Q6_K.gguf。已经打开软件时点击“重新扫描模型”。完全离线使用无需云账号或 Key；系统截图权限与已安装语音仍按电脑配置提供。</p><div class="offline-model-links"><a href="https://cnb.cool/DipSugar/YoKoLeap/-/releases/download/models-hy-mt2-1.8b-a0c709d9/Hy-MT2-1.8B-Q8_0.gguf" target="_blank" rel="noopener" data-analytics-event="model_download_click" data-analytics-position="offline">Q8 · 腾讯CNB源 ↗</a><a href="https://github.com/SmalBox/YoKoLeap/releases/download/models-hy-mt2-1.8b-a0c709d9/Hy-MT2-1.8B-Q8_0.gguf" target="_blank" rel="noopener" data-analytics-event="model_download_click" data-analytics-position="offline">Q8 · GitHub源 ↗</a><a href="https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF/resolve/a0c709d9fac510f2c807aa3af52872340dc37a4a/Hy-MT2-1.8B-Q6_K.gguf" target="_blank" rel="noopener" data-analytics-event="model_download_click" data-analytics-position="offline">腾讯 Q6 较小模型 ↗</a><a href="assets/offline-setup.md" download>保存中文离线说明 ↓</a><a href="assets/offline-setup-en.md" download lang="en">Offline setup guide (EN) ↓</a></div><p class="offline-demo-note">模型由腾讯发布。Q8 提供腾讯CNB源与 GitHub源，同一固定文件仅需下载一次；Q6 使用腾讯模型原始源。程序下载不包含大模型文件。</p></div></details>
+    </section>
+
+    <section class="section flow-section" id="flow" aria-labelledby="flow-title"><div class="container flow-grid">
+      <div class="flow-copy"><p class="eyebrow">一个顺手的学习闭环</p><h2 id="flow-title">查过的，<br>真的<span class="pink-text">留下。</span></h2><p>不必让有用的解释，<br>散落在一个又一个对话窗口里。</p><img class="flow-decoration" src="assets/materials.svg" width="130" height="130" alt="" loading="lazy"></div>
+      <div class="flow-steps"><article><span class="step-number">01</span><div><h3>先快一点，理解眼前这句。</h3><p>快捷键呼出，词典和个人资料优先返回。未精确匹配时接着离线翻译；想多懂一点，再主动请求 AI 讲解。</p><div class="inline-search"><svg class="icon"><use href="#i-search"/></svg><span lang="ko">기억하다</span><span class="inline-source">基础词典</span><kbd>↵</kbd></div></div></article>
+      <article><span class="step-number">02</span><div><h3>好回答，变成自己的资料。</h3><p>AI 结果可积累、修订、添加别名和标记。再次遇到相同内容时，优先复用已有解释。</p><div class="material-pills"><span><svg class="icon"><use href="#i-star"/></svg> 标为首选</span><span>补充自己的理解</span><span>原句与来源</span></div></div></article>
+      <article><span class="step-number">03</span><div><h3>多用一次，才更靠近学会。</h3><p>把精选内容收入学习库，用标签、集合和笔记整理，再通过认识、听辨、写出、对话和造句练习巩固。</p><div class="practice-line"><span class="practice-word" lang="ko">기억하다</span><svg class="icon"><use href="#i-arrow"/></svg><span>认识它</span><span>听懂它</span><span class="practice-active">用出来</span></div></div></article></div>
+    </div></section>
+
+    <section class="section container companion-section" id="yuezai" aria-labelledby="companion-title" data-release-version="0.48.0">
+      <div class="companion-garden motion-scene" data-motion-view="off" aria-hidden="true" inert><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" class="garden-scene" aria-hidden="true">
+  <g class="garden-sprout garden-sprout-one">
+    <path d="M259 159Q251 112 274 61" fill="none" stroke="#9aaf8b" stroke-width="2" stroke-linecap="round"/>
+    <path d="M263 129Q228 128 226 99Q255 99 263 129Z" fill="#c7d6ba"/>
+    <path d="M265 109Q300 106 303 78Q273 80 265 109Z" fill="#b0c7a7"/>
+    <path d="M271 82Q250 65 261 40Q283 55 271 82Z" fill="#d2dfbf"/>
+    <path d="M274 64Q296 59 296 39Q276 43 274 64Z" fill="#e8c3cf"/>
+  </g>
+  <g class="garden-sprout garden-sprout-two">
+    <path d="M307 160Q298 124 323 97" fill="none" stroke="#b2c2a0" stroke-width="2" stroke-linecap="round"/>
+    <path d="M308 140Q282 143 280 120Q303 116 308 140Z" fill="#d9dcb2"/>
+    <path d="M315 122Q339 125 345 104Q324 99 315 122Z" fill="#bdcdb1"/>
+    <path d="M323 101Q312 83 325 69Q342 86 323 101Z" fill="#f0d28b"/>
+  </g>
+  <g transform="translate(147 40) scale(.29)">
+    <g class="garden-butterfly">
+      <path d="M61 96C42 108 22 103 24 87C8 89 6 74 17 67C-1 51 7 21 26 24C48 27 63 55 61 96Z" fill="#efa8c5"/>
+      <path d="M70 96C88 104 103 94 98 81C117 78 120 61 109 53C128 32 116 9 98 18C76 29 64 58 70 96Z" fill="#ecd183"/>
+    </g>
+  </g>
+  <g transform="translate(218 9) scale(.17)">
+    <g class="garden-butterfly garden-butterfly-second">
+      <path d="M61 96C42 108 22 103 24 87C8 89 6 74 17 67C-1 51 7 21 26 24C48 27 63 55 61 96Z" fill="#d5c5e2"/>
+      <path d="M70 96C88 104 103 94 98 81C117 78 120 61 109 53C128 32 116 9 98 18C76 29 64 58 70 96Z" fill="#d5dfb8"/>
+    </g>
+  </g>
+  <g class="garden-seeds" fill="#dbc47e">
+    <circle cx="202" cy="111" r="2"/><circle cx="166" cy="91" r="1.5"/>
+    <path d="M232 78Q221 77 223 69Q225 63 231 65Q236 70 232 78Z" fill="#e9c3d0"/>
+  </g>
+</svg>
+</div>
+      <div class="companion-heading"><img src="assets/logo.svg?v=20261106-motion-1" width="72" height="72" alt="跃仔"><div><p class="eyebrow">v0.48.0 · 跃仔来接你</p><h2 id="companion-title">从打开那刻，<span class="pink-text">就陪在身边。</span></h2></div></div>
+      <p class="companion-intro">打开时，从中心轻轻飞到左上角；收起时，再飞回中心。<br>在你停下来需要帮助时，给出一条能接着做的建议。</p>
+      <div class="companion-cards">
+        <article><span class="mini-label">查不到词</span><h3>看看是不是筛选挡住了。</h3><p>对照检查当前筛选，找到匹配证据后再调整。关键词保留，条件也能恢复。</p><span class="companion-action">检查筛选影响 <svg class="icon"><use href="#i-arrow"/></svg></span></article>
+        <article><span class="mini-label">刚刚保存</span><h3>直接找到，刚才那一条。</h3><p>打开对应学习记录，或接着记一个易错点。不用再去列表里翻找。</p><span class="companion-action">打开这条学习记录 <svg class="icon"><use href="#i-arrow"/></svg></span></article>
+        <article><span class="mini-label">AI 查询失败</span><h3>知道下一步该看哪里。</h3><p>定位相关服务的模型、凭据或连接设置。原句留在原处，由你决定是否重试。</p><span class="companion-action">定位相关服务设置 <svg class="icon"><use href="#i-arrow"/></svg></span></article>
+      </div>
+      <p class="companion-footnote">把画面、短视频和识别文字接进学习：桌面贴片随时参考，取帧后可查词、离线翻译和朗读。确认过的译文可再次复用，喜欢的内容按语境、作品和项目整理。</p>
+      <p class="companion-footnote">以上帮助不额外调用 AI。花园与星河场景、跃仔微动和点击反馈均可在外观设置调整。</p>
+    </section>
+
+    <section class="section container welcome-section" id="welcome" aria-labelledby="welcome-title">
+      <div class="section-heading"><div><p class="eyebrow">v0.48.0 · 登录，收下这份欢迎礼</p><h2 id="welcome-title">换个心情，<br>多几件<span class="pink-text">顺手工具。</span></h2></div><p>两套主题，三项实用工具。<br>免费登录领取，图片在本机处理。</p></div>
+      <div class="welcome-cards">
+        <article class="welcome-themes"><div class="welcome-swatches" aria-hidden="true"><span>✦</span><span>✧</span></div><h3>棉花糖漫游 · 星糖夜航</h3><p>温暖糖色，或安静星光。先试穿再使用，强调色、深浅模式与快捷查询一起适配，跃仔也陪你换个心情。</p><a href="#download" data-analytics-event="download_section_click" data-analytics-position="hero">下载后在设置中试穿</a></article>
+        <article><span class="welcome-mark" aria-hidden="true">Aa</span><h3>批量图片取字</h3><p>把多张图片加入工具，一次识别中英韩文字；可修正、复制，再接着查询和学习，省去反复打开图片的操作。</p></article>
+        <article><span class="welcome-mark" aria-hidden="true">▦</span><h3>截图拼图＋导出瘦身</h3><p>把参考图排成一张，或为图片调整尺寸、格式与体积。先预览再另存，原图继续保留，不用上传图片。</p></article>
+      </div>
+      <div class="welcome-note"><p>在“设置 → 账号”登录，欢迎礼自动领取。重启与升级恢复有效会话；需要系统授权时，先说明自动登录用途。查词、截图和已有离线能力仍可不登录使用，学习资料不会自动上传。</p><a href="#questions">了解账号与反馈</a></div>
+    </section>
+
+    <section class="your-space container" aria-labelledby="space-title"><div class="space-copy"><span class="space-label"><svg class="icon"><use href="#i-lock"/></svg> 学习，按自己的节奏</span><h2 id="space-title">你的资料，<br>你的方式。</h2><p>离线查词无需注册；不同本地账号分开管理资料。译文修订后确认，下次同样的查询先用自己的答案。<br>需要 AI 时，由你选择服务；重要内容，随时备份。</p><div class="space-tags"><span>离线词典</span><span>本地账号</span><span>备份与恢复</span><span>自选 AI</span></div></div><div class="space-visual motion-scene" data-motion-view="off" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><img class="space-pig" src="assets/logo.svg?v=20261106-motion-1" width="230" height="230" alt="" loading="lazy"><span class="orbit-label label-one"><svg class="icon"><use href="#i-book"/></svg> 我喜欢的句子</span><span class="orbit-label label-two"><svg class="icon"><use href="#i-star"/></svg> 我的学习笔记</span><span class="orbit-label label-three"><svg class="icon"><use href="#i-message"/></svg> 下一次表达</span></div></section>
+
+    <section class="section container download-section" id="download" aria-labelledby="download-title"><div class="download-intro"><p class="eyebrow">让学习发生在当下</p><h2 id="download-title">下一句韩语，<br>交给<span class="pink-text">语可跃。</span></h2><p>先查词，装好模型再离线翻译，<br>慢慢建立自己的语言学习空间。</p><div class="download-shortcut"><kbd>⌘</kbd><kbd>⇧</kbd><kbd>Space</kbd><span>随时呼出，随手查。</span></div></div>
+      <div class="download-box"><div class="download-platform"><div class="platform-icon"><svg class="icon"><use href="#i-mac"/></svg></div><div><h3>下载 macOS 版</h3><p>Apple Silicon · M 系列芯片</p></div><span class="release-tag" id="app-version">v0.48.0</span></div><p class="download-description">完整程序含词典、OCR 与翻译引擎。模型独立下载一次，在设置中一键安装；下次更新不用重下。</p><a class="button button-dark download-primary" id="app-download" data-analytics-event="app_download_click" data-analytics-target="macos" data-analytics-position="download" href="https://github.com/SmalBox/YoKoLeap/releases"><svg class="icon"><use href="#i-download"/></svg><span>前往 GitHub 下载</span><svg class="icon"><use href="#i-external"/></svg></a><a class="download-mirror" id="app-mirror" data-analytics-event="app_download_click" data-analytics-target="macos" data-analytics-position="download" href="https://cnb.cool/DipSugar/YoKoLeap/-/releases">腾讯CNB 加速下载 <svg class="icon"><use href="#i-external"/></svg></a><p class="download-status" id="release-status" role="status">程序包与版本说明可在下载页查看。</p><div class="windows-download"><h3>Windows x64 版</h3><p>解压后运行 YoKoLeap.exe · Ctrl + Shift + Space 呼出</p><a class="button button-dark" id="windows-download" data-analytics-event="app_download_click" data-analytics-target="windows" data-analytics-position="download" href="https://github.com/SmalBox/YoKoLeap/releases">前往 Windows 下载</a><a class="download-mirror" id="windows-mirror" data-analytics-event="app_download_click" data-analytics-target="windows" data-analytics-position="download" href="https://cnb.cool/DipSugar/YoKoLeap/-/releases">腾讯CNB 加速下载</a><p class="download-status" id="windows-status">版本与下载信息以发布页为准。</p></div><p class="model-download-note">需要整句翻译？打开设置点击“下载并启用”，或先看 <a href="#offline">安装与完全离线指南</a>。</p><div class="download-bottom"><span>macOS Apple Silicon · Windows x64</span><a href="https://github.com/SmalBox/YoKoLeap/releases">全部版本 <svg class="icon"><use href="#i-arrow"/></svg></a></div></div>
+    </section>
+
+    <section class="section container questions" id="questions" aria-labelledby="questions-title"><div><p class="eyebrow">开始之前，你可能想知道</p><h2 id="questions-title">一点小解答。</h2><p>还有想法？<a href="https://github.com/SmalBox/YoKoLeap/issues" data-analytics-event="feedback_click" data-analytics-position="footer">和我们聊聊 <svg class="icon"><use href="#i-external"/></svg></a></p></div><div class="faq-list">
+      <details><summary>不配置 AI，也能用吗？<span aria-hidden="true">+</span></summary><p>可以。截图、贴图、短录屏、中英韩 OCR 与词典随程序离线可用。首次在设置中一键装好翻译模型后，词句、段落和识别文本也能离线翻译，无需 AI 账号或 Key。AI 讲解、问答和部分练习反馈使用你主动配置的服务。</p></details>
+      <details><summary>截图和贴图怎么用？需要哪些权限？<span aria-hidden="true">+</span></summary><p>默认截图为 ⌘/Ctrl + Alt + S，截图自动复制为 ⌘/Ctrl + Alt + Shift + S，剪贴板图片／文字贴图为 ⌘/Ctrl + Alt + V，隐藏或恢复贴图为 ⌘/Ctrl + Alt + P，贴图分组切换为 ⌘/Ctrl + Alt + G；Mac 的 Alt 为 Option，均可在设置修改。截图后按 P 贴到桌面，再移动、缩放、标注；一级菜单可锁定与解锁，穿透后从桌面管理或托盘解除。Mac 触控板捏合缩放、双指上下滑动调透明度；鼠标滚轮缩放，Ctrl/Command＋滚轮调透明度。透明度和导出瘦身位于“更多”。Mac 首次截图按系统提示开启屏幕录制权限；如需退出重开，按提示做一次。导入图片和离线 OCR 不需要录屏授权。</p></details>
+      <details><summary>截图工具有哪些顺手的操作？<span aria-hidden="true">+</span></summary><p>截图进入速度、多屏准备和连续截图已优化；工具栏保留自动布局，也能拖动空白区域调整位置。原地标注、输入文字、识别和贴到桌面，独立色盘不挤乱工具栏。截图与贴图的图标提示更快、更准确，文字编辑与锁定状态的说明同步更新。原始像素与无损画质保留，取消后可重新截图；部分 Mac 首次截图仍需按系统提示确认。</p></details>
+      <details><summary>取色、吸附与直线标注怎么用？<span aria-hidden="true">+</span></summary><p>截图时自动高亮窗口或有明显边界的矩形区块，并显示原图像素尺寸；单击采用，拖动自由框选，Tab 切换区块／整窗，Alt 临时跳过吸附。按 I 进入吸管取色，F 切换 HEX／RGB／HSL，方向键微调，C 复制色值，Esc 返回。画笔和箭头按住 Shift 绘制每 45° 的八方向直线；马赛克可选矩形或涂抹，镜像与标注共用撤销重做。</p></details>
+      <details><summary>贴图样式在哪里？文字拖动会实时显示吗？<span aria-hidden="true">+</span></summary><p>点击一级菜单的“贴图样式”，二级菜单在旁边展开。圆角独立切换，层次效果点击循环选择无效果、投影与清晰主题色边缘、投影与柔和羽化光晕，不会改变原图和导出。文字拖动默认实时显示；复杂画面下若更新较慢，短暂停下就能看到当前位置的预览，不必先松手。透明度和导出瘦身仍在“更多”，图标提示在按钮旁显示。</p></details>
+      <details><summary>长截图与原图画质怎么选？<span aria-hidden="true">+</span></summary><p>框选区域后选择长截图，按提示手动向下滚动，或启用自动滚动；Mac 自动滚动需要辅助功能权限，普通截图仍可独立使用。默认保留原始像素和无损 PNG，在设置中可选择导出原图 PNG、高清 JPEG 或紧凑 JPEG。复制、编辑和图片历史保留原图，不会因反复导出而累计降质。</p></details>
+      <details><summary>截图历史在哪里？为什么没有新增？<span aria-hidden="true">+</span></summary><p>打开“截图与贴图 → 图片历史与版本”。历史、桌面贴图、学习材料和录屏是同级分区，可看缩略图、按日期筛选和重开旧版本。页面会显示自动保留状态，关闭时点击“开启自动保留”，记录当前打开的贴图和后续截图。关闭自动保留不会删除已有记录；关闭期间已关闭、没有另存的图片无法补回。图片历史是当前本地账号的独立记录，不包含在学习资料备份中。</p></details>
+      <details><summary>短录屏怎么用？能录多长？<span aria-hidden="true">+</span></summary><p>按 ⌘/Ctrl + Alt + R 选择区域，画面保持实时；选好后用按钮或快捷键开始、结束，⌘/Ctrl + Alt + Shift + R 暂停或继续。单段最多 3 分钟、15 fps、1280×720，保存静音 H.264 MP4；GIF 最多导出 10 秒。视频可贴在桌面播放、移动和缩放，取出一帧后接着标注、OCR 与翻译。保存目录和命名模板可在设置中分别配置。</p></details>
+      <details><summary>Mac 已允许录屏，为什么首次截图仍有系统确认？<span aria-hidden="true">+</span></summary><p>部分 macOS 环境每次完全退出重开后的首次截图仍会显示额外系统确认，这是当前版本的已知问题，本版尚未消除。已有录屏权限无需反复移除或重置；系统出现确认时按提示处理。如果无法截图，请反馈系统版本、应用版本和完整提示。</p></details>
+      <details><summary>需要注册账号或购买订阅吗？<span aria-hidden="true">+</span></summary><p>离线词典、截图贴图、OCR、已安装模型的翻译与本地学习无需云账号。免费登录云账号可领取两套主题、批量图片取字、截图拼图和导出瘦身；有效会话在重启与升级后自动恢复。Mac 需要补充钥匙串授权时，会先说明用途；点击继续并在系统窗口授权后，接着恢复账号。已有授权可用时无需重复操作，也可在账号页关闭自动登录。首次启动会建立本地资料，学习内容仍留在本机。你自行配置的 AI 服务可能产生对应费用。</p></details>
+      <details><summary>怎么反馈问题、找回反馈进度？<span aria-hidden="true">+</span></summary><p>在软件“帮助与反馈”中选择 Bug 反馈、优化反馈或功能建议，再选对应模块，提交后在“我的反馈”查看进度。无需额外的平台账号；图片补充失败时，可凭工单号通过官方社群继续补充。微信号 DipSugar0928，小红书号 95891535348（蘸糖86号），也可在软件社群页查看最新加入方式。</p></details>
+      <details><summary>可以选择哪些 AI 服务？<span aria-hidden="true">+</span></summary><p>可配置 DeepSeek、Ollama、oMLX，也支持个人本机使用的 Codex 账号桥接。这些是可选的深入解析服务；默认离线翻译引擎随程序提供，翻译模型可在软件内一键安装，不需要另搭这些服务。查询内容会发给你选择的服务，失败不会自动转发其他服务，AI 使用可能产生对应费用。</p></details>
+      <details><summary>学习资料放在哪里？换电脑怎么办？<span aria-hidden="true">+</span></summary><p>历史、个人资料和学习记录默认保存在本机，各本地账号分别管理。可在“设置 → 备份与恢复”导出备份，并在另一台电脑恢复为新本地账号；目前没有云端自动同步。</p></details>
+      <details><summary>这次更新有哪些变化？<span aria-hidden="true">+</span></summary><p>v0.48.0：LingoLeap 语跃正式更名为 YoKoLeap 语可跃。跃仔和熟悉的截图、贴图、离线识别翻译、AI 讲解与学习积累继续陪伴你。原有资料、账号权益与已安装模型继续使用，无需重新开始。</p></details>
+      <details><summary>如何安装和更新？<span aria-hidden="true">+</span></summary><p>下载适合电脑的程序 ZIP：Mac 解压后将 YoKoLeap 放入“应用程序”，Windows 将解压后的完整文件夹放在固定位置，运行 YoKoLeap.exe。更新或移动后正常打开新版一次，可修正已有的开机启动位置。后续在“设置 → 软件更新”检查并下载，完成后点击“重启并安装”，程序会自动替换并启动。手动替换前需完全退出旧版；v0.18.0 之前的版本需先安装新版一次。若旧版 Windows 因代理连接失败而无法更新，可下载本版 ZIP，完全退出旧版后更换程序，并保留原有用户数据目录。词典内容可单独更新，兼容的外置模型继续复用。首次使用整句翻译，请在查询与翻译中点击“下载并启用”；完全断网电脑可按 <a href="#offline">离线部署指南</a> 提前准备模型。</p></details>
+      <details><summary>跃仔会一直打扰我吗？<span aria-hidden="true">+</span></summary><p>不会。相关建议会等待输入停顿后出现，同类引导有去重和间隔。可关闭单次气泡、停用某类主动提示，或在“设置 → 外观 → 场景与跃仔”调整提示和动效。静态模式仍能使用帮助。</p></details>
+    </div></section>
+
+    <section class="closing"><div class="container closing-inner"><img src="assets/logo.svg?v=20261106-motion-1" width="74" height="74" alt="" loading="lazy"><p>每一次好奇，都值得有下文。</p><a class="button button-dark" href="#download" data-analytics-event="download_section_click" data-analytics-position="hero">开始使用语可跃 <svg class="icon"><use href="#i-arrow"/></svg></a></div></section>
+  </main>
+
+  <footer class="footer container"><div class="footer-top"><a class="brand" href="#"><img src="assets/logo.svg?v=20261106-motion-1" width="42" height="42" alt=""><span>YoKoLeap<small>语可跃</small></span></a><p>查得清，留得住，下次用得上。</p><div class="footer-links"><a href="https://github.com/SmalBox/YoKoLeap/releases">版本记录</a><a href="https://github.com/SmalBox/YoKoLeap/issues" data-analytics-event="feedback_click" data-analytics-position="footer">使用反馈</a><a href="https://github.com/SmalBox/YoKoLeap">GitHub <svg class="icon"><use href="#i-external"/></svg></a></div></div><div class="footer-bottom"><span class="developer"><img src="assets/dipsugar.png" width="26" height="26" alt="蘸糖组织 Logo" loading="lazy">蘸糖 DipSugar <span>·</span> Powered by 蘸糖科技 SmalBox</span><small>词典来源与许可随应用提供。本站不收集学习内容。</small></div></footer>
+  <noscript><p class="noscript-note">页面演示需要 JavaScript；你仍可通过下载区域的 GitHub 或 CNB 链接获取软件。</p></noscript>
+</body>
+</html>
