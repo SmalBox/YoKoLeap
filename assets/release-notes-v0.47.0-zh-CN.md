@@ -1,6 +1,6 @@
-# YoKoLeap v0.47.0
+# LingoLeap v0.47.0
 
-简体中文 | [English release notes](https://github.com/SmalBox/YoKoLeap/releases/tag/v0.47.0)
+简体中文 | [English release notes](https://github.com/SmalBox/LingoLeapOfficial/releases/tag/v0.47.0)
 
 - 截图可自动吸附窗口及有明显边界的矩形区块，候选区恢复原图亮度并显示像素尺寸；Tab 切换区块／整窗，Alt 临时自由框选。
 - 颜色面板加入吸管取色。截图中按 I 打开像素放大镜，F 切换 HEX／RGB／HSL，方向键微调，C 复制，Esc 返回原编辑。
@@ -14,4 +14,4 @@
 
 首次安装请选择系统对应的完整 ZIP；已有安装可在“设置 → 软件更新”下载后点击“重启并安装”。手动替换前从托盘完全退出旧版。个人资料、学习记录、历史、词库与兼容模型继续复用。Mac 建议固定放在“应用程序”中使用；若系统要求补授权，软件会先解释自动登录用途，再引导完成钥匙串授权。部分 macOS 环境重开后的首次截图仍可能出现额外系统确认，可按系统提示继续。
 
-[软件下载](https://github.com/SmalBox/YoKoLeap/releases/tag/v0.47.0) · [官网](https://smalbox.github.io/YoKoLeap/) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases/tag/v0.47.0)
+[软件下载](https://github.com/SmalBox/LingoLeapOfficial/releases/tag/v0.47.0) · [官网](https://smalbox.github.io/LingoLeapOfficial/) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/LingoLeapOfficial/-/releases/tag/v0.47.0)
