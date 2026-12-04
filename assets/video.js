@@ -4,7 +4,7 @@
   if (!section) return;
   const providers = {
     bilibili: { label: "Bilibili", page: "https://www.bilibili.com/video/BV17jk1z7Efi/", embed: "https://player.bilibili.com/player.html?bvid=BV17jk1z7Efi&autoplay=1&danmaku=0" },
-    youtube: { label: "YouTube", page: "https://www.youtube.com/watch?v=S-dk_Wj8c0E", embed: "https://www.youtube-nocookie.com/embed/S-dk_Wj8c0E?autoplay=1&playsinline=1&rel=0" },
+    youtube: { label: "YouTube", page: "https://www.youtube.com/watch?v=S-dk_Wj8c0E", embed: "https://www.youtube.com/embed/S-dk_Wj8c0E?autoplay=1&playsinline=1&rel=0" },
   };
   const key = "yokoleap.video.provider";
   let saved;
@@ -18,20 +18,29 @@
   const poster = section.querySelector(".promo-poster");
   const status = section.querySelector("#video-status");
   const link = section.querySelector("#video-platform-link");
+  const reload = section.querySelector("[data-video-reload]");
+  const help = section.querySelector("#video-help");
   const buttons = [...section.querySelectorAll("[data-video-provider]")];
   const update = () => {
     section.dataset.provider = provider;
+    section.dataset.videoStarted = String(started);
+    reload.hidden = !started;
     for (const button of buttons) button.setAttribute("aria-pressed", String(button.dataset.videoProvider === provider));
     link.href = providers[provider].page;
-    link.textContent = `前往 ${providers[provider].label} 观看`;
-    status.textContent = started ? `当前播放源：${providers[provider].label}` : `点击封面观看 · ${providers[provider].label}`;
+    link.textContent = `在 ${providers[provider].label} 打开观看`;
+    help.textContent = provider === "youtube"
+      ? "若提示登录或人机验证，可直接在 YouTube 继续观看；登录状态可能无法同步到网页内播放器。"
+      : "播放遇到问题？可重新加载、切换播放源，或在 Bilibili 打开观看。";
+    status.textContent = started ? `当前播放器：${providers[provider].label}` : `点击封面观看 · ${providers[provider].label}`;
   };
   const mount = () => {
     clearTimeout(loadTimer);
     host.querySelector("iframe")?.remove();
     const iframe = document.createElement("iframe");
     iframe.title = `YoKoLeap 语可跃宣传片 · ${providers[provider].label}`;
-    iframe.src = providers[provider].embed;
+    const source = new URL(providers[provider].embed);
+    if (provider === "youtube") source.searchParams.set("origin", location.origin);
+    iframe.src = source.href;
     iframe.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
     iframe.allowFullscreen = true;
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
@@ -58,6 +67,9 @@
     update();
     mount();
   });
+  // A third-party sign-in popup has no callback we can trust. Retry only on
+  // an explicit click; returning to this tab must not interrupt a playing video.
+  reload.addEventListener("click", () => { if (started) mount(); });
   for (const button of buttons) button.addEventListener("click", () => {
     const next = button.dataset.videoProvider;
     if (!valid(next)) return;

@@ -22,6 +22,11 @@
 .promo-sources button:focus-visible, .promo-platform:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
 .promo-status { flex: 1; font-size: 14px; color: var(--muted); line-height: 1.5; }
 .promo-platform { font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }
+.promo-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.promo-reload { border: 1px solid #dce2d7; border-radius: 100px; padding: 8px 13px; background: #f7f8f5; color: var(--ink); cursor: pointer; font: inherit; font-size: 13px; }
+.promo-reload[hidden] { display: none; }
+.promo-reload:hover { background: #edf1e8; }
+.promo-reload:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
 .promo-note { font-size: 13px; color: var(--muted); margin-top: 14px; line-height: 1.7; }
 @media (max-width: 580px) {
   .promo-section { padding-top: 44px; scroll-margin-top: 100px; }
@@ -30,7 +35,8 @@
   .promo-card { border-radius: 16px; }
   .promo-controls { padding: 14px; gap: 12px; }
   .promo-status { flex-basis: 100%; order: 3; }
-  .promo-platform { margin-left: auto; }
+  .promo-actions { margin-left: auto; gap: 10px; }
+  .promo-section[data-video-started="true"] .promo-actions { flex-basis: 100%; justify-content: space-between; }
   .promo-caption { left: 16px; bottom: 16px; font-size: 14px; }
   .promo-play svg { width: 58px; height: 58px; padding: 17px; }
 }

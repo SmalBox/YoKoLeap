@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffdf8">
   <meta name="description" content="语可跃 YoKoLeap，桌面中英韩语言助手。窗口与区块吸附、吸管取色、涂抹马赛克和八方向标注，接上桌面贴图、离线识别翻译与学习积累。模型一键安装，自选 AI，资料留在本机。">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://yokoleap.aibox.nl; frame-src https://player.bilibili.com https://www.youtube-nocookie.com; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://yokoleap.aibox.nl; frame-src https://player.bilibili.com https://www.youtube.com; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
   <meta property="og:type" content="website">
   <meta property="og:title" content="语可跃 YoKoLeap · 让每一次查词，都有下文">
   <meta property="og:description" content="从截图取词、桌面贴图到离线整句翻译与学习积累。中文母语者的桌面韩语助手。">
@@ -16,8 +16,8 @@
   <link rel="apple-touch-icon" href="assets/app-icon.png">
   <link rel="stylesheet" href="assets/site.css?v=20261129-v0460">
   <link rel="stylesheet" href="assets/motion.css?v=20261128-v0452">
-  <link rel="stylesheet" href="assets/video.css?v=0483">
-  <script src="assets/video.js?v=0483" defer></script>
+  <link rel="stylesheet" href="assets/video.css?v=0483-youtube-1">
+  <script src="assets/video.js?v=0483-youtube-1" defer></script>
   <script src="assets/site.js?v=20261128-v0452" defer></script>
   <script src="assets/motion.js?v=20261128-v0452" defer></script>
   <script src="assets/analytics.js?v=20261128-analytics-1" defer></script>
@@ -146,9 +146,9 @@
           <img class="promo-cover" src="assets/promo-poster.png" width="1920" height="1080" loading="lazy" alt="YoKoLeap 语可跃与学习伙伴跃仔的宣传片封面">
           <button class="promo-poster" type="button" hidden aria-label="播放 YoKoLeap 语可跃宣传片" aria-describedby="video-status"><span class="promo-play"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="promo-caption">看见，读懂，用得上。</span></button>
         </div>
-        <div class="promo-controls"><div class="promo-sources" role="group" aria-label="选择视频播放源"><button type="button" data-video-provider="bilibili" aria-pressed="true">Bilibili</button><button type="button" data-video-provider="youtube" aria-pressed="false">YouTube</button></div><p class="promo-status" id="video-status" role="status">选择播放源，点击封面观看</p><a class="promo-platform" id="video-platform-link" href="https://www.bilibili.com/video/BV17jk1z7Efi/" target="_blank" rel="noopener noreferrer">前往 Bilibili 观看</a></div>
+        <div class="promo-controls"><div class="promo-sources" role="group" aria-label="选择视频播放源"><button type="button" data-video-provider="bilibili" aria-pressed="true">Bilibili</button><button type="button" data-video-provider="youtube" aria-pressed="false">YouTube</button></div><p class="promo-status" id="video-status" role="status">选择播放源，点击封面观看</p><div class="promo-actions"><button class="promo-reload" type="button" data-video-reload hidden>重新加载播放器</button><a class="promo-platform" id="video-platform-link" href="https://www.bilibili.com/video/BV17jk1z7Efi/" target="_blank" rel="noopener noreferrer">在 Bilibili 打开观看</a></div></div>
       </div>
-      <p class="promo-note">播放遇到问题？切换播放源，或前往 <a href="https://www.bilibili.com/video/BV17jk1z7Efi/" target="_blank" rel="noopener noreferrer">Bilibili</a>、<a href="https://www.youtube.com/watch?v=S-dk_Wj8c0E" target="_blank" rel="noopener noreferrer">YouTube</a> 观看。</p>
+      <p class="promo-note" id="video-help">播放遇到问题？切换播放源，或前往 <a href="https://www.bilibili.com/video/BV17jk1z7Efi/" target="_blank" rel="noopener noreferrer">Bilibili</a>、<a href="https://www.youtube.com/watch?v=S-dk_Wj8c0E" target="_blank" rel="noopener noreferrer">YouTube</a> 观看。</p>
     </section>
 
     <section class="section container scenes" id="scenes" aria-labelledby="scenes-title">
