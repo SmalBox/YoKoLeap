@@ -6,7 +6,14 @@
 
 **放在桌面上的中英韩语言助手。** 从歌词、台词、教材与工作消息里截下一句话，离线识别、查词和翻译，再按需讲解，留下适合自己的学习资料。
 
-**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.48.0-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.48.3-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+
+## v0.48.3：用起来，更顺手
+
+- 快捷搜索中英文输入更流畅，中文组字时保持窗口尺寸稳定。
+- 修复首次截图可能失败的问题，改善 Windows 高缩放、跨屏窗口与贴图尺寸。
+- 更新桌面运行时与剪贴板适配，修复录屏边框、取帧和 GIF 导出兼容性，资料、账号权益与外置模型继续复用。
+- [观看官网演示](https://smalbox.github.io/YoKoLeap/#watch)，从截图取词接上理解与学习，可切换播放源。
 
 ## 离线翻译模型下载
 
@@ -40,8 +47,8 @@ LingoLeap 语跃正式更名为 **YoKoLeap 语可跃**。跃仔继续陪你截�
 
 | 使用情况 | 选择 |
 | --- | --- |
-| Mac 首次安装 | `YoKoLeap-0.48.0-macos-arm64.zip`，适用于 Apple Silicon / M 系列 |
-| Windows 首次安装 | `YoKoLeap-0.48.0-windows-x64.zip`，适用于 Windows x64 |
+| Mac 首次安装 | `YoKoLeap-0.48.3-macos-arm64.zip`，适用于 Apple Silicon / M 系列 |
+| Windows 首次安装 | `YoKoLeap-0.48.3-windows-x64.zip`，适用于 Windows x64 |
 | 需要离线句子翻译 | 打开软件，在设置中一键安装 Q8 或 Q6，二选一即可 |
 | 电脑不能联网 | 提前下载程序和一个模型，按下方离线部署说明放置或导入 |
 | 已安装软件要升级 | 在“设置 → 软件更新”下载，完成后“重启并安装” |
