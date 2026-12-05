@@ -100,7 +100,7 @@ async function updateDownloads() {
     const [windows, windowsMirror] = await Promise.allSettled([verifiedApp(sources.github,key,"win32","x64"),verifiedApp(sources.cnb,key,"win32","x64")]);
     if(windows.status === "fulfilled") {
       document.querySelector("#windows-download").href=windows.value.path;
-      document.querySelector("#windows-download").textContent="下载 Windows 版";
+      document.querySelector("#windows-download").textContent="Windows ZIP 下载";
       document.querySelector("#windows-status").textContent=`v${windows.value.version} · ${(windows.value.bytes/1048576).toFixed(1)} MB · ZIP 程序包`;
       if(windowsMirror.status==="fulfilled" && windowsMirror.value.sha256===windows.value.sha256 && windowsMirror.value.version===windows.value.version && windowsMirror.value.bytes===windows.value.bytes)document.querySelector("#windows-mirror").href=windowsMirror.value.path;
     }

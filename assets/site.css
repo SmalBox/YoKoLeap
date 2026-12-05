@@ -481,6 +481,13 @@ h2 { font-size: clamp(32px, 3.1vw, 43px); line-height: 1.45; font-weight: 650; l
 .windows-download h3 { margin: 0 0 8px; }
 .windows-download > p { font-size: 13px; line-height: 1.8; color: #68736e; }
 .windows-download .button { width: 100%; justify-content: center; }
+.windows-download .windows-store { margin-top: 18px; padding-inline: 16px; font-size: 14px; }
+.windows-download .windows-store-note { margin-top: 10px; color: var(--muted); font-size: 14px; text-align: center; }
+.windows-zip-download { margin-top: 20px; padding-top: 20px; border-top: 1px dashed #d9e1de; }
+.windows-zip { color: var(--ink); border: 1px solid #cbd5cb; background: transparent; }
+.windows-zip:hover { background: var(--soft); }
+.windows-download .download-mirror { margin-top: 12px; font-size: 14px; }
+
 
 .companion-section { padding-bottom: 0; }
 .companion-heading { display: flex; align-items: center; gap: 22px; }
