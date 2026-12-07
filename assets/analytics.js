@@ -246,6 +246,16 @@
         track({ name, target: "github_issues", provider: "github", link: "external", position }, true);
         return;
       }
+      if (
+        name === "app_download_click" &&
+        link.dataset.analyticsTarget === "windows" &&
+        url.protocol === "https:" &&
+        url.hostname === "apps.microsoft.com" &&
+        url.pathname === "/detail/9P44Q1TQNX5B"
+      ) {
+        track({ name, target: "windows", provider: "microsoft", link: "external", position }, true);
+        return;
+      }
       const provider =
         url.hostname === "github.com"
           ? "github"
