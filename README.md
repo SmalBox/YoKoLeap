@@ -10,6 +10,13 @@ English | [简体中文](README.zh-CN.md)
 
 For another download option, use **[腾讯CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)**.
 
+## New in v0.48.6: consistent macOS naming and normal window stacking
+
+- The macOS menu bar, full app and program update now use YoKoLeap consistently. Existing installation locations are preserved.
+- Query, workspace and transition windows no longer stay on top of other apps. Shortcuts still bring them forward; capture and pin tools retain their required levels.
+- Data migration to yokoleap, profiles, installed models and existing OS credentials remain compatible.
+- This release updates the website ZIP builds. Microsoft Store has its own version.
+
 ## New in v0.48.5: one data folder, automatic migration
 
 - User data now lives in `yokoleap`. First launch migrates the old `lingoleap` folder with profiles, history, learning materials, image revisions and installed models preserved.
@@ -41,7 +48,7 @@ LingoLeap is now **YoKoLeap (语可跃)**. The name is new; Yuezai and your fami
 - Captures become desktop pins in place, with a brief edge shimmer to confirm placement. Closing, toolbar hover, copy, save and recognition feedback connect more smoothly. Motion can be disabled and respects system reduced-motion preferences.
 - Improved capture startup, tooltip edges and toolbar layout. Lossless originals, image history, offline OCR and translation, local materials and compatible models remain available.
 
-[阅读本版中文更新说明](assets/release-notes-v0.48.5-zh-CN.md)
+[阅读本版中文更新说明](assets/release-notes-v0.48.6-zh-CN.md)
 
 Offline dictionary, capture, OCR and installed-model translation remain available without a cloud account. Cloud login alone does not upload your library. Explicitly enable the shared lookup panel to sync word/sentence records and practice facts with YoKoEase. Account registration follows the instructions in the app; AI provider usage is separate from the free welcome gift.
 

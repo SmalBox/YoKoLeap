@@ -6,7 +6,14 @@
 
 **放在桌面上的中英韩语言助手。** 从歌词、台词、教材与工作消息里截下一句话，离线识别、查词和翻译，再按需讲解，留下适合自己的学习资料。
 
-**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.48.5-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.48.6-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+
+## v0.48.6：原生名称统一，窗口正常切换
+
+- 修复 macOS 菜单栏旧名，完整包与程序更新包统一使用 YoKoLeap；已有安装位置保持不变。
+- 查词、主界面及开关动画使用普通窗口层级，不再持续置顶；快捷键仍主动唤起，截图和贴图保留所需层级。
+- 继续保留 yokoleap 数据目录迁移、个人资料、模型和系统凭据兼容。
+- 本次更新官网 ZIP 版，Microsoft Store 版本以商店页面为准。
 
 ## v0.48.5：资料统一保存，旧数据自动迁移
 
