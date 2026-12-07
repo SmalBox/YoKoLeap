@@ -6,14 +6,14 @@
 
 **放在桌面上的中英韩语言助手。** 从歌词、台词、教材与工作消息里截下一句话，离线识别、查词和翻译，再按需讲解，留下适合自己的学习资料。
 
-**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.48.4-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.48.5-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
 
-## v0.48.4：桌面查到，手机接着学
+## v0.48.5：资料统一保存，旧数据自动迁移
 
-- 新增与 YoKoEase（语可易）的共同查询与学习档案：同账号开启后，两端查词、查句自动记录，无需逐条发送。
-- 同步查询频次和作答事实，按词义、维度与证据来源显示统一暂估和复习建议；查询次数不直接提高熟练度。
-- 支持离线待发、重试去重、历史筛选与分页；首次开启可选择合并本资料保留的历史记录，已覆盖的旧次数无法还原。
-- 保留桌面离线查询、个人资料和已安装模型；原始截图、完整 AI 对话和会话密钥不进入共同档案。
+- 用户数据目录统一为 `yokoleap`，首次启动自动迁移旧 `lingoleap` 目录，保留账号、历史、学习资料、截图版本和已安装模型。
+- 新目录已有数据时直接使用，不覆盖、不合并；迁移失败保留原数据并停止启动，修复权限后可重试。
+- 旧备份继续恢复到新目录，保留已有系统凭据兼容；注册邀请码旁的入群引导支持折叠。
+- 本次更新官网 ZIP 版，Microsoft Store 版本以商店页面为准。
 
 ## 离线翻译模型下载
 
@@ -47,8 +47,8 @@ LingoLeap 语跃正式更名为 **YoKoLeap 语可跃**。跃仔继续陪你截�
 
 | 使用情况 | 选择 |
 | --- | --- |
-| Mac 首次安装 | `YoKoLeap-0.48.4-macos-arm64.zip`，适用于 Apple Silicon / M 系列 |
-| Windows 首次安装 | `YoKoLeap-0.48.4-windows-x64.zip`，适用于 Windows x64 |
+| Mac 首次安装 | `YoKoLeap-0.48.5-macos-arm64.zip`，适用于 Apple Silicon / M 系列 |
+| Windows 首次安装 | `YoKoLeap-0.48.5-windows-x64.zip`，适用于 Windows x64 |
 | 需要离线句子翻译 | 打开软件，在设置中一键安装 Q8 或 Q6，二选一即可 |
 | 电脑不能联网 | 提前下载程序和一个模型，按下方离线部署说明放置或导入 |
 | 已安装软件要升级 | 在“设置 → 软件更新”下载，完成后“重启并安装” |
@@ -101,7 +101,7 @@ YoKoLeap/
 
 离线词典、OCR 与已安装模型的翻译无需云账号。需要更深入的解析时，主动选择自己配置的 AI 服务；默认手动调用，也可自行设置自动时机。AI 服务可能收取用量费用，离线翻译失败不会隐式切换到联网 AI。机器翻译可能出错，保留原文，重要表达可进一步核对。
 
-支持 **macOS Apple Silicon / Windows x64**。后续在“设置 → 软件更新”检查并下载安装；手动更换程序前完全退出旧版，保留原用户数据目录及外置模型目录。
+支持 **macOS Apple Silicon / Windows x64**。后续在“设置 → 软件更新”检查并下载安装；手动更换程序前完全退出旧版，保留原用户数据目录及外置模型目录。v0.48.5 起资料统一到 macOS `~/Library/Application Support/yokoleap/`、Windows `%APPDATA%\yokoleap\`，自动迁移旧 `lingoleap`。转发给别人请发送原始完整 ZIP，不附个人数据目录或 `.llbackup`。
 
 在软件“帮助与反馈”提交问题并查看进度，无需额外的平台账号。也欢迎在[本项目](https://github.com/SmalBox/YoKoLeap/issues)交流。微信号 `DipSugar0928`，小红书号 `95891535348`（蘸糖86号）；最新社群加入方式可在软件中查看。
 

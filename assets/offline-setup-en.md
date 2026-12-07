@@ -12,6 +12,8 @@ Download the full application ZIP for macOS Apple Silicon or Windows x64. Extrac
 
 In v0.45.0, select Tencent CNB, GitHub or the original source for Q8. The app downloads, verifies and installs it in its default shared folder, then selects it. Progress is shown, with pause/resume and retry. Downloads continue when you leave Settings. If you quit the app, downloaded data is kept; choose Download again to resume. If the server does not support resume, downloading restarts safely. Existing valid models are reused across app updates.
 
+From v0.48.5, the shared model folder is `~/Library/Application Support/yokoleap/translation-models/` on macOS or `%APPDATA%\yokoleap\translation-models\` on Windows. Existing `lingoleap` data and models migrate on first launch; populated new folders are never overwritten. Use the actual folder shown in Settings.
+
 ## Prepare an offline computer
 
 On a connected computer, download the full application ZIP and one model below, then transfer both using a USB drive or local network. The application ZIP includes dictionaries, OCR and the native translation engine. Do not choose a program-only update ZIP for a first installation.

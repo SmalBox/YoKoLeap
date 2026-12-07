@@ -16,7 +16,7 @@
 
 下载使用与软件更新相同的网络模式，但使用独立连接会话。连接异常时可检查系统代理，或在软件更新的网络选项中选择合适模式后重试。不会索取模型站账号或发送 AI 服务凭据。Q8 提供腾讯CNB源、GitHub源及腾讯模型原始源的固定文件链接，Q6 当前使用原始源。v0.45.0 可在软件中选择模型来源；旧版也可使用上方链接在浏览器下载，再选择本地安装。均为同一固定型号与版本。
 
-自动安装位置为 `软件默认共享模型目录`，供同一系统用户下的 YoKoLeap 本地账号共享。常见根目录为 macOS `~/Library/Application Support/lingoleap/translation-models/`、Windows `%APPDATA%/lingoleap/translation-models/`，**以设置中显示的默认安装目录为准**。不会尝试向可能不可写的应用安装目录自动塞入权重。
+自动安装位置为 `软件默认共享模型目录`，供同一系统用户下的 YoKoLeap 本地账号共享。常见根目录为 macOS `~/Library/Application Support/yokoleap/translation-models/`、Windows `%APPDATA%/yokoleap/translation-models/`，**以设置中显示的默认安装目录为准**。v0.48.5 首次启动会自动迁移旧 `lingoleap` 数据目录及已安装模型；已有新目录数据时不覆盖。不会尝试向可能不可写的应用安装目录自动塞入权重。
 
 原始数据边下载边写入摘要对应的 `.part` 文件，不在内存中缓存整份模型。仅在全部字节及 SHA-256 验证成功后原子更名为 GGUF；损坏下载会清理并提示重下，不覆盖既有可用文件。无需再存一份完整副本，下载前检查剩余磁盘空间，建议至少预留约 2.1 GB 给 Q8。
 

@@ -10,12 +10,12 @@ English | [简体中文](README.zh-CN.md)
 
 For another download option, use **[腾讯CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)**.
 
-## New in v0.48.4: continue learning with YoKoEase
+## New in v0.48.5: one data folder, automatic migration
 
-- Added shared lookup and learning records with YoKoEase. Enable sync with the same account to record word and sentence lookups automatically in both apps.
-- Sync lookup counts and practice facts, with shared provisional estimates and review suggestions separated by sense, dimension and evidence source. Lookups alone do not increase mastery.
-- Includes offline queues, idempotent retries, history filtering and pagination, and optional merge of retained history. Overwritten historical counts cannot be recovered.
-- Preserves offline lookup, profiles and installed models. Original screenshots, complete AI chats and session credentials stay out of the shared record.
+- User data now lives in `yokoleap`. First launch migrates the old `lingoleap` folder with profiles, history, learning materials, image revisions and installed models preserved.
+- Existing data in the new folder is never overwritten or merged. If migration fails, the app preserves the source and stops; retry after fixing permissions.
+- Older backups restore into the new folder, and existing OS credentials remain compatible. Registration community guidance can be collapsed beside the invitation code.
+- This release updates the website ZIP builds. Microsoft Store has its own version.
 
 ## Offline model download
 
@@ -41,7 +41,7 @@ LingoLeap is now **YoKoLeap (语可跃)**. The name is new; Yuezai and your fami
 - Captures become desktop pins in place, with a brief edge shimmer to confirm placement. Closing, toolbar hover, copy, save and recognition feedback connect more smoothly. Motion can be disabled and respects system reduced-motion preferences.
 - Improved capture startup, tooltip edges and toolbar layout. Lossless originals, image history, offline OCR and translation, local materials and compatible models remain available.
 
-[阅读本版中文更新说明](assets/release-notes-v0.48.4-zh-CN.md)
+[阅读本版中文更新说明](assets/release-notes-v0.48.5-zh-CN.md)
 
 Offline dictionary, capture, OCR and installed-model translation remain available without a cloud account. Cloud login alone does not upload your library. Explicitly enable the shared lookup panel to sync word/sentence records and practice facts with YoKoEase. Account registration follows the instructions in the app; AI provider usage is separate from the free welcome gift.
 
@@ -51,8 +51,8 @@ Offline dictionary, capture, OCR and installed-model translation remain availabl
 
 | What you need | What to get |
 | --- | --- |
-| First installation on Mac | `YoKoLeap-0.48.4-macos-arm64.zip` — Apple Silicon, M-series |
-| First installation on Windows | `YoKoLeap-0.48.4-windows-x64.zip` — Windows x64 |
+| First installation on Mac | `YoKoLeap-0.48.5-macos-arm64.zip` — Apple Silicon, M-series |
+| First installation on Windows | `YoKoLeap-0.48.5-windows-x64.zip` — Windows x64 |
 | Offline sentence translation | Install Q8 or Q6 from Settings after opening the app |
 | A computer that stays offline | Download the app and one model in advance; follow the [offline guide](https://smalbox.github.io/YoKoLeap/#offline) |
 | Updating an existing app | Use Settings → Software updates; download, then Restart and install |
@@ -87,7 +87,7 @@ Offline dictionaries, OCR and installed-model translation need no cloud account.
 
 Available for **macOS Apple Silicon and Windows x64**. Translation can make mistakes; keep the original and use contextual explanations when needed.
 
-For later versions, use **Settings → Software updates** and choose **Restart and install** after downloading. Your local materials and compatible models are retained. Fully quit the old app before manually replacing it; keep your user-data folder and any external model folder.
+For later versions, use **Settings → Software updates** and choose **Restart and install** after downloading. Your local materials and compatible models are retained. Fully quit the old app before manually replacing it; keep your user-data folder and any external model folder. From v0.48.5, data is stored in `~/Library/Application Support/yokoleap/` on macOS or `%APPDATA%\yokoleap\` on Windows, with automatic migration from `lingoleap`. Share the original full ZIP without personal data or `.llbackup` files.
 
 Developer: **蘸糖 DipSugar**
 
