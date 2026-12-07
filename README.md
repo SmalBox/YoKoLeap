@@ -10,12 +10,12 @@ English | [简体中文](README.zh-CN.md)
 
 For another download option, use **[腾讯CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)**.
 
-## New in v0.48.3: smoother everyday use
+## New in v0.48.4: continue learning with YoKoEase
 
-- Smoother quick-lookup typing in English and Chinese, with stable window sizing during IME composition.
-- Fixed possible first-capture failures and improved Windows high-DPI, cross-display window and pin sizing.
-- Updated desktop runtime and clipboard integration, including recording outline, video frame capture and GIF export fixes; existing profiles, account benefits and offline models remain available.
-- [Watch the walkthrough](https://smalbox.github.io/YoKoLeap/#watch): from capturing a sentence to understanding and learning, with a choice of video players.
+- Added shared lookup and learning records with YoKoEase. Enable sync with the same account to record word and sentence lookups automatically in both apps.
+- Sync lookup counts and practice facts, with shared provisional estimates and review suggestions separated by sense, dimension and evidence source. Lookups alone do not increase mastery.
+- Includes offline queues, idempotent retries, history filtering and pagination, and optional merge of retained history. Overwritten historical counts cannot be recovered.
+- Preserves offline lookup, profiles and installed models. Original screenshots, complete AI chats and session credentials stay out of the shared record.
 
 ## Offline model download
 
@@ -41,9 +41,9 @@ LingoLeap is now **YoKoLeap (语可跃)**. The name is new; Yuezai and your fami
 - Captures become desktop pins in place, with a brief edge shimmer to confirm placement. Closing, toolbar hover, copy, save and recognition feedback connect more smoothly. Motion can be disabled and respects system reduced-motion preferences.
 - Improved capture startup, tooltip edges and toolbar layout. Lossless originals, image history, offline OCR and translation, local materials and compatible models remain available.
 
-[阅读本版中文更新说明](assets/release-notes-v0.48.3-zh-CN.md)
+[阅读本版中文更新说明](assets/release-notes-v0.48.4-zh-CN.md)
 
-Offline dictionary, capture, OCR and installed-model translation remain available without a cloud account. Cloud login does not automatically upload or sync your learning library. Account registration follows the instructions in the app; AI provider usage is separate from the free welcome gift.
+Offline dictionary, capture, OCR and installed-model translation remain available without a cloud account. Cloud login alone does not upload your library. Explicitly enable the shared lookup panel to sync word/sentence records and practice facts with YoKoEase. Account registration follows the instructions in the app; AI provider usage is separate from the free welcome gift.
 
 **Known Mac issue:** on some macOS systems, the first capture after each full app restart still shows an additional system confirmation. This release keeps the established capture workflow but does not eliminate that prompt. Existing screen-recording permission does not need repeated removal or resetting. If capture fails, report the app version, OS version and exact message.
 
@@ -51,8 +51,8 @@ Offline dictionary, capture, OCR and installed-model translation remain availabl
 
 | What you need | What to get |
 | --- | --- |
-| First installation on Mac | `YoKoLeap-0.48.3-macos-arm64.zip` — Apple Silicon, M-series |
-| First installation on Windows | `YoKoLeap-0.48.3-windows-x64.zip` — Windows x64 |
+| First installation on Mac | `YoKoLeap-0.48.4-macos-arm64.zip` — Apple Silicon, M-series |
+| First installation on Windows | `YoKoLeap-0.48.4-windows-x64.zip` — Windows x64 |
 | Offline sentence translation | Install Q8 or Q6 from Settings after opening the app |
 | A computer that stays offline | Download the app and one model in advance; follow the [offline guide](https://smalbox.github.io/YoKoLeap/#offline) |
 | Updating an existing app | Use Settings → Software updates; download, then Restart and install |
