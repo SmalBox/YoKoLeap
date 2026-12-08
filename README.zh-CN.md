@@ -6,7 +6,14 @@
 
 **放在桌面上的中英韩语言助手。** 从歌词、台词、教材与工作消息里截下一句话，离线识别、查词和翻译，再按需讲解，留下适合自己的学习资料。
 
-**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.48.6-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.48.7-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+
+## v0.48.7：截图顺畅唤回，更新下载不被打断
+
+- 已有选区失焦后，再按截图快捷键可唤回原图和编辑。
+- 普通截图错误改为清晰状态提示，不再自动打开主窗口打断当前页面或下载；权限不足仍有指引。
+- 截图准备异常可自动恢复一次，取消或退出后不会重新弹出。
+- 发布 macOS / Windows 官网完整包与程序更新包；Microsoft Store 本次不更新。
 
 ## v0.48.6：原生名称统一，窗口正常切换
 
