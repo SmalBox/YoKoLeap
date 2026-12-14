@@ -19,7 +19,7 @@ document.addEventListener("keydown", (event) => {
     menuToggle.focus();
   }
 });
-window.matchMedia("(min-width: 581px)").addEventListener("change", (event) => {
+window.matchMedia("(min-width: 921px)").addEventListener("change", (event) => {
   if (event.matches) closeMenu();
 });
 
@@ -50,6 +50,72 @@ saveButton.addEventListener("click", () => {
   bubbleTitle.textContent = saved ? "已留下这句表达。" : demoModes.read[0];
   bubbleDescription.textContent = saved ? "切换“留下来学”，看看学习示意。" : demoModes.read[1];
 });
+
+/* Fixed examples only. Even the paste and save steps stay inside the illustration. */
+(() => {
+  const section = document.querySelector("#clipboard");
+  if (!section) return;
+  const modes = section.querySelectorAll("[data-clip-mode]");
+  const tabs = section.querySelectorAll("[data-clip-tab]");
+  const lists = section.querySelectorAll("[data-clip-list]");
+  const context = section.querySelector(".clip-context");
+  const preview = section.querySelector(".clip-preview");
+  const content = preview.querySelector(".clip-content");
+  const action = preview.querySelector(".clip-action");
+  const hint = document.createElement("p");
+  hint.className = "clip-hint";
+  const choices = section.querySelector(".clip-choices");
+  choices.append(hint);
+  choices.classList.add("interactive");
+
+  function showResult(complete) {
+    const learning = !section.querySelector("#clip-lesson").hidden;
+    preview.classList.toggle("is-complete", complete);
+    const original = learning ? "核对学习条目" : "内容预览";
+    const result = learning ? "示例学习库" : "示例消息 · 待发送";
+    preview.querySelector(".clip-label").textContent = complete ? result : original;
+    action.querySelector("span").textContent = complete ? "返回预览" : learning ? "演示保存到学习库" : "演示粘贴";
+  }
+
+  function selectItem(list, button) {
+    list.querySelectorAll("button").forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+    const id = button?.getAttribute("aria-controls") ?? "clip-lesson";
+    for (const item of content.children) item.toggleAttribute("hidden", item.id !== id);
+    showResult(false);
+  }
+
+  const headers = {
+    find: ["#i-search", "书店", "3 条匹配"],
+    reuse: ["#i-star", "常用内容", "3 条"],
+    learn: ["#i-book", "加入学习", "已选 2 条"],
+  };
+  function switchMode(mode) {
+    modes.forEach((choice) => {
+      const selected = choice.dataset.clipMode === mode;
+      choice.setAttribute("aria-pressed", String(selected));
+      if (selected) hint.textContent = choice.querySelector("span").textContent;
+    });
+    tabs.forEach((tab) => tab.setAttribute("aria-pressed", String(tab.dataset.clipTab === (mode === "reuse" ? "reuse" : "find"))));
+    const [icon, title, count] = headers[mode];
+    context.querySelector("use").setAttribute("href", icon);
+    context.querySelector("span").textContent = title;
+    context.querySelector("small").textContent = count;
+    lists.forEach((list) => {
+      list.hidden = list.dataset.clipList !== mode;
+      if (!list.hidden) selectItem(list, list.querySelector("[data-default]"));
+    });
+  }
+
+  modes.forEach((choice) => choice.addEventListener("click", () => switchMode(choice.dataset.clipMode)));
+  tabs.forEach((tab) => tab.addEventListener("click", () => switchMode(tab.dataset.clipTab)));
+  lists.forEach((list) => list.querySelectorAll("button").forEach((item) => {
+    item.addEventListener("click", () => selectItem(list, item));
+  }));
+  action.addEventListener("click", () => showResult(!preview.classList.contains("is-complete")));
+  switchMode("find");
+  section.querySelectorAll("button").forEach((button) => { button.disabled = false; });
+  action.hidden = false;
+})();
 
 /* Official download metadata is used only after signature and URL validation.
    Static Release-page links remain available if metadata is unavailable. */
