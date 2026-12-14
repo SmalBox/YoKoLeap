@@ -10,6 +10,15 @@ English | [简体中文](README.zh-CN.md)
 
 For another download option, use **[腾讯CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)**.
 
+## New in v0.49.0: find, organize and reuse copied content
+
+- Optional local clipboard history with search previews, favorites, groups, custom tabs and multi-selection.
+- Cleanup templates, merge and automation with preview, save-as-new, run logs and undo.
+- Local scheduled backup with restore verification, plus multi-page text PDF extraction. Some advanced features follow account entitlements.
+- Explicit sync for selected favorite text, groups and tabs; either count or capacity can stop additional uploads. Local history is never automatically uploaded.
+- Conservative packaging retains offline OCR, translation, dictionaries and PDF graphics dependencies. Fully quit and back up your data before upgrading.
+- macOS and Windows ZIPs update together. Microsoft Store has its own review and distribution schedule.
+
 ## New in v0.48.7: smoother capture without interrupting updates
 
 - Press the capture shortcut again to restore a selection that lost focus, keeping its image and edits.
@@ -55,7 +64,7 @@ LingoLeap is now **YoKoLeap (语可跃)**. The name is new; Yuezai and your fami
 - Captures become desktop pins in place, with a brief edge shimmer to confirm placement. Closing, toolbar hover, copy, save and recognition feedback connect more smoothly. Motion can be disabled and respects system reduced-motion preferences.
 - Improved capture startup, tooltip edges and toolbar layout. Lossless originals, image history, offline OCR and translation, local materials and compatible models remain available.
 
-[阅读本版中文更新说明](assets/release-notes-v0.48.7-zh-CN.md)
+[阅读本版中文更新说明](assets/release-notes-v0.49.0-zh-CN.md)
 
 Offline dictionary, capture, OCR and installed-model translation remain available without a cloud account. Cloud login alone does not upload your library. Explicitly enable the shared lookup panel to sync word/sentence records and practice facts with YoKoEase. Account registration follows the instructions in the app; AI provider usage is separate from the free welcome gift.
 
