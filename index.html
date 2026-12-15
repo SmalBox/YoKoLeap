@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffdf8">
   <meta name="description" content="语可跃 YoKoLeap，桌面中英韩语言助手。截图取词、桌面贴图、离线翻译。开启本地历史剪贴板，找回复制过的文字、图片和文件，收好常用表达，用 AI 把例句整理成学习笔记。">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://yokoleap.aibox.nl; frame-src https://player.bilibili.com https://www.youtube.com; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src 'self'; connect-src 'self' https://yokoleap.aibox.nl; frame-src https://player.bilibili.com https://www.youtube.com; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
   <meta property="og:type" content="website">
   <meta property="og:title" content="语可跃 YoKoLeap · 让每一次查词，都有下文">
   <meta property="og:description" content="截图取词，离线翻译。用历史剪贴板找回刚才的句子，收好常用表达，接着学韩语。">
@@ -16,8 +16,8 @@
   <link rel="apple-touch-icon" href="assets/app-icon.png">
   <link rel="stylesheet" href="assets/site.css?v=0491-notes-1">
   <link rel="stylesheet" href="assets/motion.css?v=20261128-v0452">
-  <link rel="stylesheet" href="assets/video.css?v=0483-youtube-1">
-  <script src="assets/video.js?v=0483-youtube-1" defer></script>
+  <link rel="stylesheet" href="assets/video.css?v=0491-gallery-1">
+  <script src="assets/video.js?v=0491-gallery-1" defer></script>
   <script src="assets/site.js?v=0490-clipboard-1" defer></script>
   <script src="assets/motion.js?v=20261128-v0452" defer></script>
   <script src="assets/analytics.js?v=20261128-analytics-1" defer></script>
@@ -153,16 +153,61 @@
 
     <div class="facts-band"><div class="container facts"><p>从遇见韩语，<br><strong>到更懂韩语。</strong></p><div><strong>11,000<span>+</span></strong><span>独立词形，离线随手查</span></div><div><strong>韩 · 中 · 英</strong><span>三语对照，理解更完整</span></div><div><strong>你的本机</strong><span>个人资料，由自己积累</span></div></div></div>
 
-    <section class="container promo-section" id="watch" aria-labelledby="watch-title">
-      <div class="promo-heading"><div><p class="eyebrow">跟着跃仔，走一遍</p><h2 id="watch-title">从看见，到学会。</h2></div><p>截图、理解、积累与复习，<br>看看它们如何连成一次顺手的学习。</p></div>
-      <div class="promo-card">
-        <div class="promo-player" aria-label="YoKoLeap 宣传视频">
-          <img class="promo-cover" src="assets/promo-poster.png" width="1920" height="1080" loading="lazy" alt="YoKoLeap 语可跃与学习伙伴跃仔的宣传片封面">
-          <button class="promo-poster" type="button" hidden aria-label="播放 YoKoLeap 语可跃宣传片" aria-describedby="video-status"><span class="promo-play"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span><span class="promo-caption">看见，读懂，用得上。</span></button>
+    <section class="container promo-section" id="watch" aria-labelledby="watch-title" aria-roledescription="视频轮播">
+      <div class="promo-heading">
+        <div><p class="eyebrow">视频演示</p><h2 id="watch-title">跟着跃仔，走一遍。</h2></div>
+        <div class="promo-nav" data-video-ui hidden>
+          <button type="button" data-preview-toggle title="暂停预览"><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg><span>暂停预览</span></button>
+          <button type="button" data-step="-1" aria-label="上一部" title="上一部"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button type="button" data-step="1" aria-label="下一部" title="下一部"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
         </div>
-        <div class="promo-controls"><div class="promo-sources" role="group" aria-label="选择视频播放源"><button type="button" data-video-provider="bilibili" aria-pressed="true">Bilibili</button><button type="button" data-video-provider="youtube" aria-pressed="false">YouTube</button></div><p class="promo-status" id="video-status" role="status">选择播放源，点击封面观看</p><div class="promo-actions"><button class="promo-reload" type="button" data-video-reload hidden>重新加载播放器</button><a class="promo-platform" id="video-platform-link" href="https://www.bilibili.com/video/BV17jk1z7Efi/" target="_blank" rel="noopener noreferrer">在 Bilibili 打开观看</a></div></div>
       </div>
-      <p class="promo-note" id="video-help">播放遇到问题？切换播放源，或前往 <a href="https://www.bilibili.com/video/BV17jk1z7Efi/" target="_blank" rel="noopener noreferrer">Bilibili</a>、<a href="https://www.youtube.com/watch?v=S-dk_Wj8c0E" target="_blank" rel="noopener noreferrer">YouTube</a> 观看。</p>
+      <div class="promo-card" id="watch-clipboard">
+        <div class="promo-gallery">
+          <div class="promo-stage" data-swipe>
+            <div class="promo-player">
+              <div class="promo-slide" data-slide="clipboard" aria-hidden="true">
+                <picture><source media="(max-width: 699px) and (max-aspect-ratio: 4/5)" srcset="assets/clipboard-tall.png"><img src="assets/clipboard-wide.png" alt="" loading="lazy" draggable="false"></picture>
+                <video muted playsinline preload="none" disablepictureinpicture></video>
+              </div>
+              <div class="promo-slide" data-slide="tour" aria-hidden="true" hidden>
+                <img src="assets/promo-poster.png" alt="" loading="lazy" draggable="false">
+                <video muted playsinline preload="none" disablepictureinpicture></video>
+              </div>
+              <button class="promo-poster" type="button" hidden aria-label="播放历史剪贴板完整版" aria-describedby="video-status"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
+            </div>
+            <progress class="promo-progress" aria-hidden="true" hidden max="1" value="0"></progress>
+            <div class="promo-landscape-note" aria-hidden="true" hidden><strong>从看见，到学会。</strong><span>横过手机，放大观看</span></div>
+          </div>
+          <div class="promo-list" data-swipe data-video-ui hidden role="group" aria-label="选择视频，可左右滑动或使用方向键">
+            <p>选集 <span>左右滑动切换</span></p>
+            <button type="button" data-film="clipboard" aria-pressed="true">
+              <img src="assets/clipboard-wide.png" alt="" loading="lazy" draggable="false" width="96" height="54">
+              <span>历史剪贴板<small>找回、复用与整理</small></span>
+            </button>
+            <button type="button" data-film="tour" aria-pressed="false">
+              <img src="assets/promo-poster.png" alt="" loading="lazy" draggable="false" width="96" height="54">
+              <span>语可跃全览<small>截图、查词与复习</small></span>
+            </button>
+          </div>
+          <div class="promo-options" data-video-ui hidden>
+            <div class="promo-formats" role="group" aria-label="选择历史剪贴板视频方向">
+              <button type="button" data-format="auto" aria-pressed="true">自动</button>
+              <button type="button" data-format="wide" aria-pressed="false">横屏</button>
+              <button type="button" data-format="tall" aria-pressed="false">竖屏</button>
+            </div>
+            <span class="promo-wide-only" hidden>全览仅提供横屏版</span>
+            <button class="promo-full" type="button"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span>播放完整版</span></button>
+          </div>
+        </div>
+        <div class="promo-controls" data-video-ui hidden>
+          <div class="promo-sources" role="group" aria-label="选择视频播放源"><button type="button" data-video-provider="bilibili" aria-pressed="true">Bilibili</button><button type="button" data-video-provider="youtube" aria-pressed="false">YouTube</button></div>
+          <p class="promo-status" id="video-status" role="status"></p>
+          <div class="promo-actions"><button class="promo-reload" type="button" data-video-reload hidden>重新加载播放器</button><a class="promo-platform" id="video-platform-link" href="https://www.bilibili.com/video/BV1rDUNzWE3G/" target="_blank" rel="noopener noreferrer">在 Bilibili 打开观看</a></div>
+        </div>
+      </div>
+      <p class="promo-note" id="video-help" data-video-ui hidden></p>
+      <noscript><p>历史剪贴板横屏版 · <a href="https://www.bilibili.com/video/BV1rDUNzWE3G/">Bilibili</a> / <a href="https://youtu.be/5f1lQNs95KI">YouTube</a></p><p>历史剪贴板竖屏版 · <a href="https://www.bilibili.com/video/BV1E9UNzHEvX/">Bilibili</a> / <a href="https://youtube.com/shorts/D0MkWjjghY0">YouTube</a></p><p>语可跃全览 · <a href="https://www.bilibili.com/video/BV17jk1z7Efi/">Bilibili</a> / <a href="https://www.youtube.com/watch?v=S-dk_Wj8c0E">YouTube</a></p></noscript>
     </section>
 
     <section class="section container scenes" id="scenes" aria-labelledby="scenes-title">
@@ -203,7 +248,7 @@
         <div class="clip-intro">
           <p class="eyebrow"><span class="status-dot"></span> 历史剪贴板</p>
           <h2 id="clipboard-title">复制过的，<span class="pink-text">接着用。</span></h2>
-          <p>刚复制了图片，又想用上一句？<br>用关键词找回复制过的文字、图片和文件。</p>
+          <p>刚复制了图片，又想用上一句？<br>用关键词找回复制过的文字、图片和文件。<br><a class="text-link clip-video" href="#watch-clipboard"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>看 1 分钟演示</a></p>
         </div>
         <div class="clip-choices" role="group" aria-label="切换历史剪贴板示例">
           <button type="button" data-clip-mode="find" aria-pressed="true" aria-controls="clip-demo" disabled>
