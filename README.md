@@ -10,6 +10,14 @@ English | [简体中文](README.zh-CN.md)
 
 For another download option, use **[腾讯CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)**.
 
+## New in v0.49.1 · Turn copied text into study notes
+
+- Select text in clipboard history and describe what you want in AI organization. Start with examples for merging notes, making lists, extracting vocabulary or removing line numbers.
+- Compare the draft with its sources and a separate model review. Edit, recheck and save a new entry with undo. Generated regular expressions are tested and run locally.
+- Keep working or submit another request for the same notes. Background tasks shows progress, lets you cancel queued requests and keeps results separate.
+- Source limits per task are 3,000 characters locally, 20,000 when signed in and 100,000 with Advanced AI organization. Results are limited to 24,000 characters. Choose a model with enough context for your input.
+- Use your own configured model. Review and revision may resend approved text and incur provider charges. Save temporary results before exiting or switching accounts.
+
 ## New in v0.49.0: find, organize and reuse copied content
 
 - Optional local clipboard history with search previews, favorites, groups, custom tabs and multi-selection.
@@ -64,7 +72,7 @@ LingoLeap is now **YoKoLeap (语可跃)**. The name is new; Yuezai and your fami
 - Captures become desktop pins in place, with a brief edge shimmer to confirm placement. Closing, toolbar hover, copy, save and recognition feedback connect more smoothly. Motion can be disabled and respects system reduced-motion preferences.
 - Improved capture startup, tooltip edges and toolbar layout. Lossless originals, image history, offline OCR and translation, local materials and compatible models remain available.
 
-[阅读本版中文更新说明](assets/release-notes-v0.49.0-zh-CN.md)
+[阅读本版中文更新说明](assets/release-notes-v0.49.1-zh-CN.md)
 
 Offline dictionary, capture, OCR and installed-model translation remain available without a cloud account. Cloud login alone does not upload your library. Explicitly enable the shared lookup panel to sync word/sentence records and practice facts with YoKoEase. Account registration follows the instructions in the app; AI provider usage is separate from the free welcome gift.
 
