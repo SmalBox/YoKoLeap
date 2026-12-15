@@ -6,7 +6,15 @@
 
 **放在桌面上的中英韩语言助手。** 从歌词、台词、教材与工作消息里截下一句话，离线识别、查词和翻译，再按需讲解，留下适合自己的学习资料。
 
-**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.1-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.2-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+
+## v0.49.2 · 换台电脑，沿用熟悉的快捷键
+
+- 登录后侧栏显示云账号，个人空间中可查看当前本机资料。多人共用设备时，先切换或新建资料再登录，避免混用历史和设置。
+- 在「设置 → 账号 → 设置同步」先比较差异，再选择采用云端设置或用本机设置更新云端。每份资料分别开启，普通云账号即可使用。
+- 可同步界面语言、外观、部分查询偏好和搜索、截图、贴图、录屏、历史剪贴板等快捷键。此功能不上传密钥、设备路径、系统权限或历史内容。
+- 两端同时修改时保留差异供你选择。快捷键冲突会保留原配置。暂停本机同步后云端副本仍在。
+- 修复关闭快捷搜索时，被遮挡的主窗口可能意外置前的问题。
 
 ## v0.49.1 · 一句话，把复制的内容整理成笔记
 

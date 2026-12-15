@@ -10,6 +10,14 @@ English | [简体中文](README.zh-CN.md)
 
 For another download option, use **[腾讯CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)**.
 
+## New in v0.49.2 · Take your shortcuts to your next computer
+
+- See your signed-in account in the sidebar and the active local profile in Personal space. Switch or create a profile before another person signs in.
+- Go to Settings → Account → Settings sync. Compare changes, then choose which version to keep. Enable sync separately for each profile with any cloud account.
+- Sync language, appearance, selected search preferences and shortcuts for search, capture, pins, recording and clipboard history. Settings sync excludes credentials, device paths, permissions and history.
+- Review concurrent edits before overwriting anything. Shortcut conflicts keep your local configuration. Pausing sync preserves the cloud copy.
+- Closing Quick search no longer brings a covered main window to the front.
+
 ## New in v0.49.1 · Turn copied text into study notes
 
 - Select text in clipboard history and describe what you want in AI organization. Start with examples for merging notes, making lists, extracting vocabulary or removing line numbers.
@@ -72,7 +80,7 @@ LingoLeap is now **YoKoLeap (语可跃)**. The name is new; Yuezai and your fami
 - Captures become desktop pins in place, with a brief edge shimmer to confirm placement. Closing, toolbar hover, copy, save and recognition feedback connect more smoothly. Motion can be disabled and respects system reduced-motion preferences.
 - Improved capture startup, tooltip edges and toolbar layout. Lossless originals, image history, offline OCR and translation, local materials and compatible models remain available.
 
-[阅读本版中文更新说明](assets/release-notes-v0.49.1-zh-CN.md)
+[阅读本版中文更新说明](assets/release-notes-v0.49.2-zh-CN.md)
 
 Offline dictionary, capture, OCR and installed-model translation remain available without a cloud account. Cloud login alone does not upload your library. Explicitly enable the shared lookup panel to sync word/sentence records and practice facts with YoKoEase. Account registration follows the instructions in the app; AI provider usage is separate from the free welcome gift.
 
