@@ -84,7 +84,7 @@
     help.hidden = !started;
     help.textContent = provider === "youtube"
       ? "若提示登录或人机验证，可直接在 YouTube 继续观看。登录状态可能无法同步到网页内播放器。"
-      : "播放遇到问题？可重新加载、切换播放源，或在 Bilibili 打开观看。";
+      : "如果没有自动播放，请点画面中的播放键。仍无法播放时，可切换播放源或在 Bilibili 打开观看。";
     status.textContent = started ? title + " · " + direction + " · " + platform : title + " · " + direction;
   }
 
