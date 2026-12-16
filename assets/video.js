@@ -36,7 +36,7 @@
   const valid = value => Object.prototype.hasOwnProperty.call(providers, value);
   let manual = valid(saved);
   let provider = manual ? saved : root.lang.toLowerCase().startsWith("zh") ? "bilibili" : "youtube";
-  let film = order[0];
+  let film = location.hash === "#watch-clipboard" ? "clipboard" : order[0];
   let format = "auto";
   let orientation;
   let started = false;
@@ -290,10 +290,10 @@
   }
 
   const openClipboard = () => {
-    if (location.hash === "#watch-clipboard") select("clipboard", -1);
+    if (location.hash === "#watch-clipboard") select("clipboard", 1);
   };
   window.addEventListener("hashchange", openClipboard);
-  document.querySelector(".clip-video")?.addEventListener("click", () => select("clipboard", -1));
+  document.querySelector(".clip-video")?.addEventListener("click", () => select("clipboard", 1));
   portrait.addEventListener("change", () => {
     if (!started && orientation !== desired()) display();
   });

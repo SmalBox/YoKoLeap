@@ -6,7 +6,15 @@
 
 **放在桌面上的中英韩语言助手。** 从歌词、台词、教材与工作消息里截下一句话，离线识别、查词和翻译，再按需讲解，留下适合自己的学习资料。
 
-**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.2-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.3-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+
+## v0.49.3 · 一键打开主界面，优先同步常用文字
+
+- 在「设置 → 全局快捷键 → 常用入口」为「打开主界面」选一组按键，点击「应用快捷键」。新增的 7 项默认留空，只保存在当前本机资料。
+- 在「设置 → 账号 → 剪贴板同步」调整每处同步范围。可优先保留固定文字，再用最近加入的内容补足。应用前先看哪些会新增或移出，移出云端不会删除本机原文。
+- 常用和分组可分别按加入时间排序。修复同一张图片先加入分组、再加入常用时在分组中出现两次的问题。
+- 把截图取字、文字型 PDF 提取或整理结果加入学习库后，可直接查看学习条目，再从共享学习档案接力到语可易练习。
+- Windows 推荐使用 Microsoft Store，实际上架时间以商店审核为准。Windows ZIP 内的程序未签名，Mac 版未获 Apple 公证。请核对发布来源与同版本 SHA256SUMS.txt，校验不符请勿运行。
 
 ## v0.49.2 · 换台电脑，沿用熟悉的快捷键
 

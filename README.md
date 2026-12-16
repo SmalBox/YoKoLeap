@@ -10,6 +10,14 @@ English | [简体中文](README.zh-CN.md)
 
 For another download option, use **[腾讯CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)**.
 
+## New in v0.49.3 · Choose your shortcuts and the text you keep in sync
+
+- Bind Open main window in Settings → Global shortcuts and apply your changes. Seven new tray shortcuts start unassigned and stay in the active local profile.
+- Choose what to sync under Settings → Account → Clipboard sync. Keep pinned text first and fill remaining slots with recent entries. Review additions and removals before applying. Removing a cloud copy keeps the local original.
+- Sort favorites and groups by when you added each item. Saving a grouped image as a favorite no longer makes it appear twice in that group.
+- Open library entries saved from screenshots, extracted PDF text or cleaned text, then continue practicing in YoKoEase from your shared learning profile.
+- We recommend Microsoft Store on Windows. Availability depends on review. The Windows ZIP contains unsigned executables. The Mac app is not notarized by Apple. Verify your source and check SHA256SUMS.txt for this release. Do not run mismatched files.
+
 ## New in v0.49.2 · Take your shortcuts to your next computer
 
 - See your signed-in account in the sidebar and the active local profile in Personal space. Switch or create a profile before another person signs in.
@@ -80,7 +88,7 @@ LingoLeap is now **YoKoLeap (语可跃)**. The name is new; Yuezai and your fami
 - Captures become desktop pins in place, with a brief edge shimmer to confirm placement. Closing, toolbar hover, copy, save and recognition feedback connect more smoothly. Motion can be disabled and respects system reduced-motion preferences.
 - Improved capture startup, tooltip edges and toolbar layout. Lossless originals, image history, offline OCR and translation, local materials and compatible models remain available.
 
-[阅读本版中文更新说明](assets/release-notes-v0.49.2-zh-CN.md)
+[阅读本版中文更新说明](assets/release-notes-v0.49.3-zh-CN.md)
 
 Offline dictionary, capture, OCR and installed-model translation remain available without a cloud account. Cloud login alone does not upload your library. Explicitly enable the shared lookup panel to sync word/sentence records and practice facts with YoKoEase. Account registration follows the instructions in the app; AI provider usage is separate from the free welcome gift.
 
