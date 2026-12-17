@@ -10,6 +10,14 @@ English | [简体中文](README.zh-CN.md)
 
 For another download option, use **[腾讯CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)**.
 
+## New in v0.49.4 · Listen as you review scanned pages
+
+- Drop a PDF into Clipboard History → Tools → PDF text extraction. Select pages from thumbnails, crop a passage or read the left column before the right. Scanned pages are processed on your device. Check names and numbers against the original.
+- Listen to a query before searching, or select a passage to hear it. Read aloud is also available for captured text, pinned content and PDF corrections. Adjust Chinese, Korean and English voices and speed in Settings.
+- Organize long text in sections and review each batch together. Find omissions and duplicates, correct individual results and recheck them. Save a sequence of cleanup steps and reapply the selected preset.
+- Fixed clipped source previews and Codex references in multi-text tasks. Refresh the Codex model list in AI organization settings and choose separate writing and review models. Remote use requires confirmation and may consume quota or incur charges.
+- We recommend Microsoft Store on Windows. Availability depends on review. The Windows ZIP contains unsigned executables. The Mac app is not notarized by Apple. Verify your source and check SHA256SUMS.txt for this release. Do not run mismatched files.
+
 ## New in v0.49.3 · Choose your shortcuts and the text you keep in sync
 
 - Bind Open main window in Settings → Global shortcuts and apply your changes. Seven new tray shortcuts start unassigned and stay in the active local profile.

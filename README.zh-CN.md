@@ -6,7 +6,15 @@
 
 **放在桌面上的中英韩语言助手。** 从歌词、台词、教材与工作消息里截下一句话，离线识别、查词和翻译，再按需讲解，留下适合自己的学习资料。
 
-**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.3-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.4-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+
+## v0.49.4 · 扫描教材，边听边校对
+
+- 在「历史剪贴板 → 整理工具 → PDF文字提取」拖入 PDF。可用缩略图选页，框选一段或按左栏、右栏的顺序取字，再对照原页校正。扫描页在本机识别，请复核数字、专名和易混字符。
+- 查词前点输入框旁的喇叭，或选中一段文字试听。截图取字结果、贴图和 PDF 校对稿也支持朗读，可在设置中调整中、韩、英音色与语速。
+- 长文可按段整理、同批审校。定位遗漏和重复，修正单条后再复查。多步清洗支持保存方案，已选中的方案也能直接重新应用。
+- 修复 AI 整理原文溢出和 Codex 分段来源引用问题。在「AI 整理 → 更多设置」刷新 Codex 模型，单独选择整理和审校模型。使用远程模型需确认发送范围，可能消耗账号额度或产生费用。
+- Windows 推荐使用 Microsoft Store，实际上架时间以商店审核为准。Windows ZIP 内的程序未签名，Mac 版未获 Apple 公证。请核对发布来源与同版本 SHA256SUMS.txt，校验不符请勿运行。
 
 ## v0.49.3 · 一键打开主界面，优先同步常用文字
 
