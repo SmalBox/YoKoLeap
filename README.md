@@ -10,6 +10,14 @@ English | [简体中文](README.zh-CN.md)
 
 For another download option, use **[腾讯CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)**.
 
+## New in v0.49.5 · Resume and review batches
+
+- Save a batch and choose to keep the task on this Mac or PC. Reselect the original material in the same order to continue. Preview the combined result locally. Undoing the merge keeps the individual batches.
+- Optional AI review checks all original passages and batch results together and flags issues without rewriting your work. Confirm the scope before using a remote model. Provider fees may apply. A new option removes leading list numbers while preserving times and numbers in the text.
+- Open the original PDF page and detect its layout. Adjust up to four columns, spanning headings, equal-height table rows and slight skew. OCR runs on your device. Check spacing, times and proper names against the original.
+- After an online refresh, eligible codes redeemed for advanced automation or PDF batch processing allow up to 24 hours of offline use. Check the expiry in your account. Trials, gifts, AI and cloud features are excluded.
+- We recommend Microsoft Store on Windows. Availability depends on review. The Windows ZIP contains unsigned executables. The Mac app is not notarized by Apple. Verify your source and check SHA256SUMS.txt for this release. Do not run mismatched files.
+
 ## New in v0.49.4 · Listen as you review scanned pages
 
 - Drop a PDF into Clipboard History → Tools → PDF text extraction. Select pages from thumbnails, crop a passage or read the left column before the right. Scanned pages are processed on your device. Check names and numbers against the original.

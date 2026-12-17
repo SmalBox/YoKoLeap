@@ -6,7 +6,15 @@
 
 **放在桌面上的中英韩语言助手。** 从歌词、台词、教材与工作消息里截下一句话，离线识别、查词和翻译，再按需讲解，留下适合自己的学习资料。
 
-**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.4-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.5-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+
+## v0.49.5 · 分批整理，接着上次继续
+
+- 长文按批整理时，保存一批后可选择「在本机保留任务」。下次按原顺序选中同一份原文，就能继续下一批。合并前可在本机核对，撤销合并仍保留各批结果。
+- 需要跨批核对时，可选择让 AI 审校全部原文和各批结果。它只列出疑点，不改写结果。使用远程模型前请确认发送范围，调用可能产生费用。清理列表时还可以只删行首编号，保留正文中的时间和数字。
+- 在 PDF 逐页校对里点击「查看原页 → 检测版面」，可调整最多四栏的阅读顺序、跨栏标题、等高表格和轻微倾斜。扫描页在本机取字，请核对英文空格、时间和专名。
+- 通过普通兑换码获得的自动整理增强和 PDF 批处理，联网刷新权益后最多可离线使用 24 小时。实际截止时间可在「我的权益」查看。试用、赠送、AI 和云服务不适用。
+- Windows 推荐使用 Microsoft Store，实际上架时间以商店审核为准。Windows ZIP 内的程序未签名，Mac 版未获 Apple 公证。请核对发布来源与同版本 SHA256SUMS.txt，校验不符请勿运行。
 
 ## v0.49.4 · 扫描教材，边听边校对
 
