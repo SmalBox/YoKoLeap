@@ -6,7 +6,13 @@
 
 **放在桌面上的中英韩语言助手。** 从歌词、台词、教材与工作消息里截下一句话，离线识别、查词和翻译，再按需讲解，留下适合自己的学习资料。
 
-**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.5-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.6-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+
+## v0.49.6 · 横向长截图与自由拼图
+
+- 长截图支持向左、向右和向下滚动。截取 Finder 分栏、宽表格或网页时可框定滚动区域，保留两侧固定内容。滚过头可以暂停、预览并选择终点。
+- 登录云账号后，打开贴图工具栏的「组合编辑」，可以裁剪、等距或按比例扩边，并从文件、当前剪贴板、剪贴板历史或截图与贴图历史添加图片。点击历史缩略图可先查看原图。
+- 拼图支持自由拖动和重叠。画布随图层边界扩大或收紧，按住 Shift 对齐边缘，双击或按 C 裁剪所选图片。空白处可保留透明、选纯色或铺背景图。
 
 ## v0.49.5 · 分批整理，接着上次继续
 
