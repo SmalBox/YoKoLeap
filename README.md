@@ -10,6 +10,12 @@ English | [简体中文](README.zh-CN.md)
 
 For another download option, use **[腾讯CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)**.
 
+## New in v0.49.7 · Resume a horizontal capture
+
+- Horizontal scrolling capture starts in automatic mode when permission is available. If a scrollbar drag skips a section, compare the last aligned view with the live selection and drag back until the guides show the same detail. Capture resumes automatically. You can also restart from a new position in the same selection.
+- Choose how to receive updates in My Feedback. While YoKoLeap is running, important ticket updates can appear in a theme-aware bubble in the foreground or a silent system notification in the background. Click to open the ticket. NEW labels disappear after the feature is used.
+- On macOS, the collapsed lookup window stays above the browser. Opening or closing clipboard history now preserves the lookup window’s visibility.
+
 ## New in v0.49.6 · Capture and arrange wide images
 
 - Capture wide tables, Finder columns and pages by scrolling left, right or down. Select the moving area to keep fixed side panels at the edges. If you overshoot, pause and choose the endpoint in the preview.

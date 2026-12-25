@@ -6,7 +6,13 @@
 
 **放在桌面上的中英韩语言助手。** 从歌词、台词、教材与工作消息里截下一句话，离线识别、查词和翻译，再按需讲解，留下适合自己的学习资料。
 
-**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.6-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.7-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+
+## v0.49.7 · 横向长截图接着截
+
+- 选择向左或向右长截图时，有权限就默认自动滚动。手动拖动滚动条跳过一段后，对照最后对齐的画面和当前选区，拖回到两条标线附近出现相同内容，采集会自动继续。也可以点「原选区重截」，在同一选区从新起点开始。
+- 在「我的反馈」可选择提醒方式。运行或驻留托盘时，工单有重要进展，前台显示随主题变化的气泡，后台可发静音系统通知。点击可查看对应反馈。新功能入口带有 NEW 标记，使用后消失。
+- 修复 macOS 上浏览器遮挡查词收缩框的问题。呼出或收起历史剪贴板时，快捷查词窗口保持原来的显示状态。
 
 ## v0.49.6 · 横向长截图与自由拼图
 
