@@ -1,0 +1,34 @@
+name: Deploy verified 0.49.14 website
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 'c662b004ff006bd43343847dfbdc94e7ff10966c'
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - name: Verify and stage public files
+        run: |
+          echo '6cddf38cc9c0b6e642d4e6bb5660a6690a52c54f6f375ad03d2288bb733e5a1c  index.html' | sha256sum -c -
+          echo '504d09c1f286f1e77587ad33a2452acb106db0658a2d9586a4c7074d2a28e46c  assets/release-notes-v0.49.14-zh-CN.md' | sha256sum -c -
+          mkdir _site
+          cp index.html .nojekyll _site/
+          cp -R assets updates _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deployment
