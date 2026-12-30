@@ -6,7 +6,13 @@
 
 **放在桌面上的中英韩语言助手。** 从歌词、台词、教材与工作消息里截下一句话，离线识别、查词和翻译，再按需讲解，留下适合自己的学习资料。
 
-**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.7-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+**[下载语可跃](https://github.com/SmalBox/YoKoLeap/releases)** · [官网](https://smalbox.github.io/YoKoLeap/) · [本版中文更新说明](assets/release-notes-v0.49.14-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)
+
+## v0.49.14 · 停留确认滚动区域
+
+- 长截图先选方向，再开始采集。在自动滚动模式下，把鼠标移到目标区域并停留 1 秒，指针旁的圆环填满后开始滚动。经过另一栏会重新计时，移出选区会停止滚动。
+- 拖住「长截图」标题栏可以移动面板，拖动边缘可以调整大小。采集时能看到整张长图的预览，方便检查已截到哪里。
+- 点击「结束并贴图」即可把当前长图贴到桌面。滚过头时也可以先选择终点，再保留需要的部分。
 
 ## v0.49.7 · 横向长截图接着截
 

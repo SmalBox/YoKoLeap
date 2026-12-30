@@ -10,6 +10,12 @@ English | [简体中文](README.zh-CN.md)
 
 For another download option, use **[腾讯CNB 加速下载](https://cnb.cool/DipSugar/YoKoLeap/-/releases)**.
 
+## New in v0.49.14 · Hover to start scrolling
+
+- Choose a capture direction and start. In automatic mode, hover over the target pane for one second. Scrolling starts when the ring beside the pointer fills. Moving to another pane restarts the countdown. Moving outside the selection stops scrolling.
+- Drag the title bar to move the capture panel or drag an edge to resize it. The live overview shows the whole image as it grows.
+- Choose Finish and Pin to place the current image on the desktop in one click. If you scroll too far, choose an endpoint to keep just the part you need.
+
 ## New in v0.49.7 · Resume a horizontal capture
 
 - Horizontal scrolling capture starts in automatic mode when permission is available. If a scrollbar drag skips a section, compare the last aligned view with the live selection and drag back until the guides show the same detail. Capture resumes automatically. You can also restart from a new position in the same selection.
